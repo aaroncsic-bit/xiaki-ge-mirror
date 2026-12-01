@@ -1,13 +1,36 @@
 {
   "schema_version": 1,
-  "feed_revision": 31,
-  "generated_at": "2026-12-01T06:19:18.287Z",
+  "feed_revision": 32,
+  "generated_at": "2026-12-01T07:49:17.589Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
     "feed_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/data/notices.json"
   },
   "notices": [
+    {
+      "id": "sea-event-2026-12-01-lucia-appreciation",
+      "revision": 1,
+      "status": "published",
+      "category": "sea_event",
+      "category_label": "SEA 活動",
+      "server_scope": "SEA",
+      "sea_release_status": "confirmed",
+      "title": "2026 年 12 月露西亞的感謝祭",
+      "summary": "神秘禮物箱、冬季補給委託、代幣商店與每週持券排名獎勵。",
+      "content_text": "Lucia’s Appreciation Event\n\n2026 年 12 月露西亞的感謝祭\n\n冬季感謝祭開放兩項活動。開禮物箱可領累計獎勵，完成每日補給任務則可獲得樂透券與商店代幣。\n\n開始 2026年12月2日 SEA 例行維修後\n期間 共 6 週\n\n禮物箱內容 開箱次數獎勵 冬季補給任務 樂透獎項 代幣商店 每週持券排名\n\n路西亞的神秘禮物箱開箱活動\n\n活動期間，部分販售中的付費商品有機率開出「路西亞的神秘禮物箱」，也能透過這些商品的累計輪次獎勵取得。官方會從原本出現率最高的基本品項中撥出部分機率給禮物箱。\n\n開啟活動開始前就已持有的禮物箱，同樣計入開箱次數。達到指定次數可領取額外獎勵，各輪獎勵最多可重複領取 2 次。\n\n活動結束後，禮物箱內容會重設，未領取的次數獎勵也無法再領。「路西亞的神秘禮物箱」本身無法在商城或其他地方直接購買。\n\n禮物箱內容\n每開啟一箱，隨機獲得下列其中一項，數量依表中所示。\n\n道具 數量\n\n林頓閃亮20週年角色召喚石禮包 1\n\n林頓20週年角色箱子禮包 1\n\n林頓20週年角色召喚石禮包Ⅰ 1\n\n林頓20週年角色召喚石禮包Ⅱ 1\n\n林頓20週年角色召喚石禮包Ⅲ 1\n\n20週年紀念雷蒂雅開拓日誌 1\n\n20週年紀念高速成長禮包Ⅰ 1\n\n20週年紀念高速成長禮包Ⅱ 1\n\n20週年紀念宗師禮包 1\n\n20週年紀念名人禮包 1\n\n20週年紀念大師禮包 1\n\n20週年紀念達人禮包 1\n\n20週年紀念-全套禮包 1\n\n20週年紀念強化禮包 1\n\n20週年紀念-附魔禮包 1\n\n20週年紀念-插槽加工禮包 1\n\n20週年紀念造型禮包 1\n\n20週年紀念天鵝湖基本禮包 1\n\n20週年紀念天鵝湖精選禮包（Essential） 1\n\n20週年紀念天鵝湖精華禮包（Essentials） 1\n\n20週年紀念天鵝湖裝備禮包 1\n\n20週年紀念拉薇爾白天鵝特殊禮包 1\n\n20週年紀念伊貝拉黑天鵝特殊禮包 1\n\n20週年紀念拉薇爾白天鵝經典禮包 1\n\n20週年紀念伊貝拉黑天鵝經典禮包 1\n\n林頓20週年角色卡片箱子 1\n\n林頓20週年武器箱子Ⅰ 1\n\n林頓20週年武器箱子Ⅱ 1\n\n林頓20週年角色卡片召喚石 1\n\n林頓20週年角色戒指召喚石 1\n\n林頓20週年角色卡片+祕笈召喚石 1\n\n20週年紀念角色卡片召喚石Ⅰ 1\n\n20週年紀念角色卡片召喚石Ⅱ 1\n\n20週年紀念角色武器造型召喚石 1\n\n20週年紀念角色勳章召喚石 1\n\n20週年紀念角色神器召喚石 1\n\n20週年紀念角色造型召喚石 1\n\n20週年紀念角色髮型召喚石 1\n\n20週年紀念特殊寵物箱子 1\n\n輝煌的20週年禮物箱子 1\n\n華麗的20週年禮物箱子 1\n\n閃耀的20週年禮物箱子 1\n\n特別的20週年禮物箱子 1\n\n露西亞的冬季抽獎券 1\n\n冬季樂透券 10\n\n冬季商店代幣 50\n\n累計開箱次數獎勵\n\n累計開箱次數 道具 數量\n\n1 神聖角色卡箱兌換券 1\n\n5 5大元素武器箱子 1\n\n10 全收藏用角色卡片召喚石 1\n\n15 特別的20週年禮物箱子 20\n\n20 20週年紀念特殊寵物箱子 1\n\n30 20週年紀念造型禮包 1\n\n40 使魔外出服飾箱子 1\n\n50 20週年紀念高速成長禮包Ⅰ 1\n\n77 閃耀的20週年禮物箱子 20\n\n100 全角色卡片召喚石 1\n\n125 20週年紀念高速成長禮包Ⅱ 1\n\n150 20週年紀念名人禮包 1\n\n175 20週年紀念宗師禮包 1\n\n200 華麗的20週年禮物箱子 20\n\n250 團戰BOSS飾品製作捲箱子 1\n\n300 團戰BOSS飾品製作捲箱子Ⅱ 1\n\n350 活動用5大元素武器+8箱子 3\n\n400 使魔外出服飾召喚石 3\n\n500 20週年紀念雷蒂雅開拓日誌 1\n\n600 活動用伊奈克斯空靈武器+8強化箱子 3\n\n777 全豪華角色卡片召喚石 1\n\n888 貝雷塔閃耀緋紅里維艾拉髮型 1\n\n999 貝雷塔閃耀緋紅里維艾拉服飾 1\n\n1200 20週年紀念拉薇爾白天鵝經典禮包 3\n\n1350 20週年紀念伊貝拉黑天鵝經典禮包 3\n\n1500 活動用團戰BOSS飾品召喚石 1\n\n1650 活動用團戰BOSS戒指召喚石 1\n\n1800 活動用5大元素飾品召喚石 1\n\n1999 莉莉閃耀縞瑪瑙里維艾拉髮型 1\n\n2026 莉莉閃耀縞瑪瑙里維艾拉服飾 1\n\n2222 5大元素飾品製作捲召喚石 1\n\n2223 露西亞的深切謝意（限時勳章） 1\n\n2350 林頓20週年角色箱子禮包 3\n\n2550 2026里維艾拉豪華禮包 3\n\n2750 +7 防具消失防止劑：法蘭諾 20\n\n2950 +8 防具消失防止劑：法蘭諾 20\n\n3150 +7 防具消失防止劑：馬甲套裝 20\n\n3333 +8 防具消失防止劑：馬甲套裝 20\n\n3535 5大元素飾品製作捲箱子 2\n\n3777 團戰BOSS飾品製作捲箱子 3\n\n3999 團戰BOSS飾品製作捲箱子Ⅱ 3\n\n4123 林頓閃耀20週年角色召喚石禮包 5\n\n4321 5大元素飾品製作捲召喚石 2\n\n4444 輝煌的20週年禮物箱子 20\n\n露西亞的深切謝意\n\n限時勳章 · 30 天 獻上由衷的感謝，願好運常伴你左右。\n\n攻擊力 +8%、防禦力 +8、所有能力值 +8、貫穿力 +8、免疫力 +8、對怪物攻擊力 +8%。\n\n露西亞的冬季補給委託\n\n所有家族皆可參加。進入城鎮後會收到活動任務郵件，再到立普圖衛中央廣場與 NPC「露西亞」對話，即可進行每日任務。\n\n平日每日任務獎勵\n\n道具 數量\n\n冬季樂透券 1\n\n冬季商店代幣 20\n\n週末每日任務獎勵\n\n道具 數量\n\n冬季樂透券 2\n\n冬季商店代幣 100\n\n冬季樂透獎項\n\n獎等 道具 數量\n\n1 冬季商店代幣 12,000\n\n2 路西亞的神秘禮物箱 200\n\n3 全收藏用豪華角色卡片召喚石 1\n\n4 冬季商店代幣 1,000\n\n5 收藏用神聖角色卡箱兌換券 1\n\n6 冬季商店代幣 100\n\n7 活動用家族大廳增加許可證 2\n\n8 活動用進階名人卡片 1\n\n9 冬季商店代幣 20\n\n10 Superior A 經驗值卡片 10\n\n未中獎 — —\n\n冬季代幣商店\n使用冬季商店代幣兌換。所有限購數量於每週日重設。\n\n道具 價格（代幣） 每週限購數量\n\n冬季樂透券 10 50\n\n全收藏用豪華角色卡片召喚石 12,000 1\n\n全收藏用角色卡片召喚石 3,000 2\n\n活動用黛烏斯馬其娜飾品召喚石 2,000 1\n\n活動用阿彼思深淵武裝飾品召喚石 1,000 1\n\n活動用法蘭諾飾品召喚石 1,000 2\n\n活動用5大元素武器召喚石 700 3\n\n活動用神聖角色卡箱兌換券 500 3\n\n活動用38等級武器箱子 400 3\n\n褪色的法蘭諾祝福－39級 300 2\n\n褪色的法蘭諾祝福－38級 150 2\n\n名人G經驗值卡片 8 20,000\n\n大師G經驗值卡片 4 20,000\n\n達人G經驗值卡片 2 20,000\n\n活動用農場經驗值卡片A箱子 2 20,000\n\n露西亞的冬季抽獎券 100 —\n\n活動用莎拉的眼淚 25 5\n\n活動用星星的眼淚 40 5\n\n活動用家族大廳增加許可證 80 10\n\n活動用靈魂水晶 60 30\n\n每週持券排名獎勵\n\n每週例行維修時，依各伺服器分別統計家族持有的「露西亞的冬季抽獎券」，向排名前三的家族發送下列獎勵。每週維修時會回收所有家族持有的這種抽獎券。\n\n持券排名 道具\n\n第 1 名 活動用5大元素武器+10強化箱子\n\n林頓的附魔卷軸箱子召喚石\n\n使魔附魔卷軸召喚石\n\n帕傑藍尼的附魔卷軸召喚石\n\n第 2 名 活動用5大元素武器+9強化箱子\n\n使魔附魔卷軸召喚石\n\n帕傑藍尼的附魔卷軸召喚石\n\n第 3 名 活動用5大元素武器+8箱子\n\n帕傑藍尼的附魔卷軸召喚石\n\n夏希漢化｜非官方繁體中文整理\n\n查看 SEA 官方原文公告",
+      "published_at": null,
+      "published_date": "2026-12-01",
+      "published_precision": "date",
+      "updated_at": "2026-12-01T07:49:17.589Z",
+      "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/lucia-appreciation-event/",
+      "source_url": "https://www.granadoespada.com/page/newsview.php?n=874",
+      "image_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/lucia-appreciation-event/assets/hero.jpg",
+      "important": false,
+      "expires_at": null,
+      "withdrawn_at": null,
+      "content_hash": "sha256:1670e55a7b2525002fb36515d8e28e0edfeb2fcd13c7e2b9b3af8b1dd12c97f4"
+    },
     {
       "id": "sea-event-2026-11-18-autumn-double-treat-event",
       "revision": 2,
@@ -492,9 +515,58 @@
       "content_hash": "sha256:7b8bdb5842e049a08e261debb57cfb0b94e83c27091944dbaf91a3c5012492e5"
     },
     {
-      "id": "sea-maintenance-2026-11-25",
+      "id": "sea-maintenance-2026-12-02",
       "revision": 1,
       "status": "published",
+      "category": "sea_maintenance",
+      "category_label": "SEA 維修",
+      "server_scope": "SEA",
+      "sea_release_status": "confirmed",
+      "title": "2026年12月2日 SEA 例行維修公告",
+      "summary": "林頓箱子結束販售，斯特拉的神祕禮物箱開始特賣，露西亞的兩項活動開放 6 週。",
+      "content_text": "SGT／台灣時間 2026年12月2日 13:00～16:00\n\nEST／美國東部時間 2026年12月2日 00:00～03:00\n\nCET／歐洲中部時間 2026年12月2日 06:00～09:00\n\nSCHEDULED MAINTENANCE · 2026.12.02\n\n例行維修內容\n\n商城\n\n林頓箱子結束販售\n\n移除主力隊員 多洛莉絲、隊長 羅琳、女王賽爾尼喬書亞、喬書亞與艾薩克身上的【林頓的祝福】。\n\n斯特拉的神祕禮物箱特賣（2 週）\n\n商城可購買單盒或 10＋1 組合。特賣期間累計開啟指定次數可領取額外獎勵，各輪獎勵最多可重複領取 3 次。特賣結束後無法再領次數獎勵，箱中內容也會恢復為基本品項。\n\n查看 SEA 官方斯特拉特賣頁\n\n商城另新增 30 盒、50 盒及 100 盒裝的「斯特拉的神祕禮物箱」禮包，這三款禮包皆可交易。\n\n活動\n\n露西亞的感謝祭開始（6 週）\n\n開啟路西亞的神秘禮物箱可領累計次數獎勵。 夏希漢化繁中頁 · SEA 官方活動原文\n\n露西亞的冬季補給委託開始（6 週）\n\n完成每日委託可獲得冬季樂透券與冬季商店代幣。 夏希漢化繁中頁 · SEA 官方活動原文\n\n2026 突破極限活動結束\n\n主力隊員 多洛莉絲的突破極限活動於本次維修結束。 夏希漢化繁中頁 · SEA 官方活動原文\n\n系統維護\n\n官方將對內部伺服器與系統進行例行維護。\n\n查看 SEA 官方維修公告",
+      "published_at": null,
+      "published_date": "2026-12-01",
+      "published_precision": "date",
+      "updated_at": "2026-12-01T07:49:17.589Z",
+      "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/#maintenance",
+      "source_url": "https://www.granadoespada.com/page/newsview.php?n=875",
+      "image_url": null,
+      "important": false,
+      "expires_at": "2026-12-02T16:00:00+08:00",
+      "withdrawn_at": null,
+      "maintenance_windows": [
+        {
+          "timezone_code": "SGT",
+          "timezone_label": "台灣時間",
+          "date": "2026-12-02",
+          "start_time": "13:00",
+          "end_time": "16:00",
+          "display_text": "2026年12月2日 13:00～16:00"
+        },
+        {
+          "timezone_code": "EST",
+          "timezone_label": "美國東部時間",
+          "date": "2026-12-02",
+          "start_time": "00:00",
+          "end_time": "03:00",
+          "display_text": "2026年12月2日 00:00～03:00"
+        },
+        {
+          "timezone_code": "CET",
+          "timezone_label": "歐洲中部時間",
+          "date": "2026-12-02",
+          "start_time": "06:00",
+          "end_time": "09:00",
+          "display_text": "2026年12月2日 06:00～09:00"
+        }
+      ],
+      "content_hash": "sha256:7b7796c6785d450fb7d7085eeb28451609d403114cc7a8a3bb72d9592e734f90"
+    },
+    {
+      "id": "sea-maintenance-2026-11-25",
+      "revision": 2,
+      "status": "withdrawn",
       "category": "sea_maintenance",
       "category_label": "SEA 維修",
       "server_scope": "SEA",
@@ -505,13 +577,13 @@
       "published_at": null,
       "published_date": "2026-11-24",
       "published_precision": "date",
-      "updated_at": "2026-11-24T06:39:00.627Z",
+      "updated_at": "2026-12-01T07:49:17.589Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/#maintenance",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=873",
       "image_url": null,
       "important": false,
       "expires_at": "2026-11-25T15:00:00+08:00",
-      "withdrawn_at": null,
+      "withdrawn_at": "2026-12-01T07:49:17.589Z",
       "maintenance_windows": [
         {
           "timezone_code": "SGT",
@@ -538,7 +610,7 @@
           "display_text": "2026年11月25日 06:00～08:00"
         }
       ],
-      "content_hash": "sha256:1217d110a246cc0a414c82ffa5ca257827f67da42ed298abcca91971f67ba062"
+      "content_hash": "sha256:27a74bc0f36cad0ef535a06e003811043bfa8e9ccf8209aaf73a06719a8129fb"
     },
     {
       "id": "sea-maintenance-2026-11-20-temporary",
