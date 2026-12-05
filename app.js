@@ -62,7 +62,49 @@ document.querySelectorAll('[data-tabs]').forEach(tabs => {
   });
 });
 
-const observedSections = [...document.querySelectorAll('main section[id]')];
+const downloadTabs = [...document.querySelectorAll('#download-tabs button')];
+const manualPanel = document.getElementById('manual-panel');
+function showDownloadTab(active) {
+  for (const tab of downloadTabs) {
+    const selected = tab === active;
+    tab.setAttribute('aria-selected', String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    document.getElementById(tab.getAttribute('aria-controls')).hidden = !selected;
+  }
+  updateProgress();
+}
+downloadTabs.forEach((tab, i) => {
+  tab.addEventListener('click', () => showDownloadTab(tab));
+  tab.addEventListener('keydown', event => {
+    const next = {ArrowRight: 1-i, ArrowLeft: 1-i, Home: 0, End: 1}[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    showDownloadTab(downloadTabs[next]);
+    downloadTabs[next].focus();
+  });
+});
+function openDownloadTarget(hash) {
+  const target = document.getElementById(hash.slice(1));
+  if (hash === '#manager-notes') {
+    showDownloadTab(downloadTabs[0]);
+    target.open = true;
+    target.querySelector('summary').focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'start' });
+  } else if (target && manualPanel.contains(target)) {
+    showDownloadTab(downloadTabs[1]);
+    target.scrollIntoView();
+  } else if (hash === '#download') {
+    showDownloadTab(downloadTabs[0]);
+  }
+}
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link) openDownloadTarget(link.hash);
+});
+addEventListener('hashchange', () => openDownloadTarget(location.hash));
+openDownloadTarget(location.hash);
+
+const observedSections = [...document.querySelectorAll('main > section[id]')];
 const navLinks = [...document.querySelectorAll('#main-nav a')];
 
 function updateActiveNavigation() {

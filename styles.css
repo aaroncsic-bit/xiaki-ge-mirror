@@ -430,3 +430,27 @@ footer { padding: 34px 0; color: #8e8578; border-top: 1px solid #3f382e; backgro
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+#download-tabs {border:1px solid #75654e}
+.manager-hero {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(24px,4vw,52px)}
+.manager-hero h3 {margin:.4em 0;font-size:clamp(27px,3vw,40px)}
+.manager-hero p:not(.panel-kicker),.launch-guide p {color:#c9bfad}
+.manager-reminder {padding-inline-start:12px;border-inline-start:2px solid #aa8954;font-size:.95rem;line-height:1.7}
+.manager-reminder a {display:inline-block;color:#f1d391;text-decoration:underline;text-underline-offset:.2em}
+.manager-hero .game-button {
+  display: flex;
+  width: min(100%, 260px);
+  min-height: 60px;
+  margin: 22px auto 0;
+  font-size: 20px;
+}
+#manager-notes {scroll-margin-top:90px}
+#manager-panel .image-button img {width:100%;height:auto;aspect-ratio:auto;object-fit:contain;transform:none}
+.launch-guide {margin-top:16px;padding:18px clamp(18px,3vw,34px)}
+.launch-guide summary {cursor:pointer;color:#efd7a9;font-weight:bold}
+.launch-steps {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.launch-steps figure {margin:0}
+.launch-steps figcaption {margin-bottom:10px}
+.launch-steps .image-button {width:min(100%,350px)}
+.guide-section {margin-block:56px;scroll-margin-top:95px}
+@media(max-width:740px){.manager-hero,.launch-steps{grid-template-columns:minmax(0,1fr)}}

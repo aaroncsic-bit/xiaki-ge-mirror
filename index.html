@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://aaroncsic-bit.github.io/xiaki-ge-mirror/assets/ge-logo.jpg">
   <title>夏希漢化｜SEA漢化・GE漢化・GE翻譯</title>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"夏希漢化","alternateName":["SEA漢化","GE漢化","GE翻譯"],"url":"https://aaroncsic-bit.github.io/xiaki-ge-mirror/","inLanguage":"zh-Hant","description":"Granado Espada SEA 繁體中文漢化、SEA活動、韓版新資訊與GE翻譯整理。"}</script>
-  <link rel="stylesheet" href="styles.css?v=20261119-camiel">
+  <link rel="stylesheet" href="styles.css?v=20261205-manager-download">
 </head>
 <body>
   <div class="page-progress" aria-hidden="true"><span></span></div>
@@ -28,9 +28,7 @@
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">選單</button>
     <nav id="main-nav" aria-label="主要導覽">
-      <a href="#download">下載</a>
-      <a href="#install">安裝</a>
-      <a href="#remove">移除</a>
+      <a href="#download">下載漢化</a>
       <a href="#issues">已知問題</a>
       <a href="#updates">活動更新</a>
       <a href="#kr-news">韓版資訊</a>
@@ -48,15 +46,15 @@
           <h1 id="hero-title"><span class="title-script">夏希漢化</span><small>Xia-Xi Localization</small></h1>
           <p class="lead">夏希漢化整理 Granado Espada（GE）SEA漢化、GE漢化與GE翻譯內容，收錄漢化下載教學、SEA活動及韓版新資訊。</p>
           <div class="hero-actions">
-            <a class="game-button primary" href="#download">取得漢化包</a>
-            <a class="game-button" href="#install">查看安裝教學</a>
+            <a class="game-button primary" href="#download">下載漢化管理器</a>
+            <a class="game-button" href="#install">手動安裝教學</a>
           </div>
         </div>
 
         <aside class="status-panel game-panel" aria-label="目前版本資訊">
           <div class="panel-heading"><span>漢化狀態</span><span class="lamp" aria-hidden="true"></span></div>
           <dl>
-            <div><dt>官方版本</dt><dd>Ver.42.37.01</dd></div>
+            <div><dt>官方版本</dt><dd>Ver.42.40.97</dd></div>
             <div><dt>語言內容</dt><dd>中英合併</dd></div>
             <div><dt>適用平台</dt><dd>Windows / Steam</dd></div>
           </dl>
@@ -70,10 +68,98 @@
     <section class="section shell" id="download">
       <div class="section-title">
         <p class="eyebrow">DOWNLOAD TERMINAL</p>
-        <h2>下載漢化包</h2>
-        <p>目前已合併英文內容，其他項目將逐步更新。</p>
+        <h2>漢化下載</h2>
       </div>
-
+      <div class="tab-list" role="tablist" aria-label="漢化安裝方式" id="download-tabs">
+        <button id="manager-tab" type="button" role="tab" aria-selected="true" aria-controls="manager-panel">安裝器下載</button>
+        <button id="manual-tab" type="button" role="tab" aria-selected="false" aria-controls="manual-panel" tabindex="-1">手動安裝</button>
+      </div>
+      <div id="manager-panel" role="tabpanel" aria-labelledby="manager-tab">
+        <div class="manager-hero game-panel">
+          <div>
+            <p class="panel-kicker">WINDOWS · STEAM</p>
+            <h3>夏希漢化管理器</h3>
+            <p>安裝 GE SEA 繁體中文漢化，查看漢化狀態、更新摘要與 SEA 維修公告。</p>
+            <p class="manager-reminder">本管理器為第三方公開測試工具。安裝前請先關閉遊戲，並閱讀「<a href="#manager-notes">使用前請注意</a>」。</p>
+            <a class="game-button primary" href="https://drive.google.com/file/d/1GuRtqa0MDZ5tb4SlLi0Fq2dhEJdOQOdq/view?usp=sharing" target="_blank" rel="noopener noreferrer">下載安裝器</a>
+          </div>
+          <button class="image-button" type="button" data-lightbox="assets/installer/manager-home.png" aria-label="放大管理器首頁畫面"><img src="assets/installer/manager-home.png" width="1430" height="934" alt="夏希漢化管理器首頁，可查看漢化安裝狀態與 SEA 維修公告"></button>
+        </div>
+        <details class="launch-guide game-panel">
+          <summary>首次開啟時出現「Windows 已保護您的電腦」？</summary>
+          <p>本管理器為個人開發及免費提供的第三方工具，目前尚未採用 Windows 信任的程式碼簽章憑證（Authenticode），因此首次開啟時，可能出現 Microsoft Defender SmartScreen 安全性提示。</p>
+          <p>請務必確認程式來自夏希漢化提供的正式下載來源，並核對檔案完整性。確認無誤且了解相關風險後，再自行決定是否執行。</p>
+          <p>若出現病毒偵測或其他異常安全性警告，請暫停執行並向作者反映，切勿直接關閉防毒軟體或系統安全防護功能。</p>
+          <div class="launch-steps">
+            <figure><figcaption>1．點選「其他資訊」</figcaption><button class="image-button" type="button" data-lightbox="assets/installer/more-info.png" aria-label="放大其他資訊示意圖"><img loading="lazy" src="assets/installer/more-info.png" alt="Windows 提示中，紅圈標出其他資訊"></button></figure>
+            <figure><figcaption>2．核對檔名後，點選「仍要執行」</figcaption><button class="image-button" type="button" data-lightbox="assets/installer/run.png" aria-label="放大仍要執行示意圖"><img loading="lazy" src="assets/installer/run.png" alt="檔名為夏希漢化管理器.exe，紅圈標出仍要執行"></button></figure>
+          </div>
+        </details>
+        <details class="launch-guide game-panel" id="manager-notes">
+          <summary>使用前請注意</summary>
+          <ol>
+            <li>夏希漢化管理器為個人獨立開發的免費第三方工具，並非《Granado Espada》官方推出或授權之程式。</li>
+            <li>本管理器目前為公開測試版本，雖已進行多項功能及安全性測試，仍可能因個人電腦環境、作業系統或遊戲版本差異而發生未預期的問題。</li>
+            <li>進行漢化安裝、更新或解除漢化前，請先關閉遊戲，並確認所選擇的遊戲安裝路徑正確。</li>
+            <li>管理器執行安裝、更新、檔案驗證或還原作業期間，請勿強制關閉程式、關閉電腦或手動修改相關檔案。</li>
+            <li>遊戲官方維修或版本更新後，可能造成漢化內容失效、遭到覆蓋或暫時無法使用，請耐心等待後續相容性確認及漢化更新。</li>
+            <li>請務必透過夏希漢化提供的正式下載來源取得管理器，避免使用來路不明、經第三方修改或重新封裝的版本。</li>
+            <li>若使用過程中發生異常，請保留相關錯誤訊息及畫面截圖，並透過指定管道向作者回報。</li>
+          </ol>
+        </details>
+        <details class="launch-guide game-panel">
+          <summary>免責聲明</summary>
+          <p>夏希漢化管理器及相關漢化內容，係由個人基於對《Granado Espada》的熱愛，自主開發、翻譯及維護，免費提供玩家使用，與遊戲官方、開發商及營運商無隸屬或合作關係。</p>
+          <p>本管理器涉及遊戲部分檔案之替換與還原。使用者應自行確認遊戲服務條款及相關使用規範，並充分了解使用第三方漢化工具可能產生的風險。</p>
+          <p>作者無法保證遊戲官方對第三方漢化工具之政策不會變更，亦無法保證所有遊戲版本、作業系統及個人電腦環境均能正常相容。</p>
+          <p>本管理器及漢化內容以現有狀態提供，不保證其永久可用、完全無錯誤或持續提供更新與維護服務。</p>
+          <p>因遊戲官方政策變更、第三方程式衝突、使用者操作不當、非正式來源下載或其他非作者可合理控制之因素，所造成的遊戲異常、檔案損毀、帳號限制或其他損失，在適用法律允許的範圍內，作者不承擔相關賠償責任。</p>
+          <p>本聲明不排除或限制依法不得免除之責任。</p>
+          <p>《Granado Espada》相關遊戲名稱、商標、圖片、原始文本及其他遊戲素材，其權利仍歸各原權利人所有。</p>
+          <p>夏希漢化管理器及作者自行創作之內容，相關權利由作者依法保留。未經作者同意，請勿擅自修改、重新封裝、冒名發布或作為營利用途。</p>
+          <p>使用者應於下載及使用前充分閱讀相關注意事項，並自行評估是否使用本工具。</p>
+          <p>感謝各位玩家的支持、理解與包容。</p>
+          <p>夏希漢化</p>
+        </details>
+        <details class="launch-guide game-panel">
+          <summary>資料與隱私聲明</summary>
+          <ul>
+            <li>本管理器不要求玩家提供遊戲帳號及密碼。</li>
+            <li>本管理器不蒐集或上傳玩家的遊戲帳號、密碼及私人資料。</li>
+            <li>遊戲路徑、介面偏好、漢化安裝紀錄及通知已讀狀態等設定，均儲存於玩家本機。</li>
+            <li>本管理器會使用 Windows「文件（Documents）」資料夾作為相關作業資料及暫存檔案的存放位置，僅供管理器功能運作使用，不會任意讀取或修改玩家的其他私人文件。</li>
+            <li>管理器僅依功能需求連線至相關服務，以取得漢化更新、管理器更新及遊戲公告等資訊。</li>
+            <li>請勿任意刪除或修改管理器所建立的作業資料夾及相關檔案，以免影響漢化安裝、更新、解除漢化及管理器正常運作。</li>
+          </ul>
+        </details>
+        <section class="guide-section" id="remove-manager" aria-labelledby="remove-manager-title">
+          <div class="section-title">
+            <p class="eyebrow" lang="en">MANAGER REMOVAL GUIDE</p>
+            <h2 id="remove-manager-title">如何移除夏希漢化管理器？</h2>
+          </div>
+          <div class="tabs game-panel">
+            <div class="tab-panel">
+              <p>若您不再需要使用夏希漢化管理器，可依照以下步驟進行移除：</p>
+              <ol>
+                <li>關閉《Granado Espada》遊戲。</li>
+                <li>開啟管理器，前往「漢化與字型」頁面，點選「解除漢化」。</li>
+                <li>等待解除漢化完成，並確認遊戲已恢復原始語系。</li>
+                <li>完全關閉管理器，包含 Windows 系統匣內的背景執行程式。</li>
+                <li>刪除「夏希漢化管理器.exe」。</li>
+                <li>如不再需要保留個人設定及相關作業紀錄，可進一步清除管理器所建立的專用資料夾。</li>
+              </ol>
+              <p><strong>注意事項：</strong></p>
+              <ul>
+                <li>直接刪除管理器 EXE 並不會自動解除已安裝的漢化。</li>
+                <li>請務必先完成解除漢化，再清除管理器相關作業資料。</li>
+                <li>若未來仍有使用管理器的需求，可保留相關設定及作業資料，以便日後繼續使用。</li>
+                <li>若解除漢化時發生異常，請勿急於刪除相關檔案，建議先聯繫作者協助處理。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div id="manual-panel" role="tabpanel" aria-labelledby="manual-tab" hidden>
       <div class="download-console game-panel">
         <div class="download-art" role="img" aria-label="Granado Espada 遊戲角色畫面"></div>
         <div class="download-info">
@@ -89,15 +175,9 @@
         </div>
       </div>
 
-      <div class="update-strip">
-        <span class="update-label">NEXT UPDATE</span>
-        <p><time datetime="2026-12-02">12/02</time> 新增「露西亞的感謝祭」、「露西亞的冬季補給委託」</p>
-      </div>
-    </section>
-
-    <section class="section section-dark" id="install">
-      <div class="shell">
-        <div class="section-title left">
+    <section class="guide-section" id="install">
+      <div>
+        <div class="section-title">
           <p class="eyebrow">FIELD MANUAL · 01</p>
           <h2>如何安裝</h2>
           <p>三個步驟完成部署。安裝前請先關閉遊戲。</p>
@@ -140,7 +220,7 @@
       </div>
     </section>
 
-    <section class="section shell" id="remove">
+    <section class="guide-section" id="remove">
       <div class="section-title">
         <p class="eyebrow">FIELD MANUAL · 02</p>
         <h2>如何移除</h2>
@@ -168,9 +248,16 @@
       </div>
     </section>
 
+      </div>
+      <div class="update-strip">
+        <span class="update-label">NEXT UPDATE</span>
+        <p><time datetime="2026-12-02">12/02</time> 新增「露西亞的感謝祭」、「露西亞的冬季補給委託」</p>
+      </div>
+    </section>
+
     <section class="section section-dark" id="issues">
       <div class="shell">
-        <div class="section-title left">
+        <div class="section-title">
           <p class="eyebrow">KNOWN ISSUES</p>
           <h2>已知問題</h2>
           <p>以下項目仍需拆包解析，目前暫時無法修正與翻譯。</p>
@@ -419,6 +506,6 @@
   </dialog>
 
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=20261118-sea"></script>
+  <script src="app.js?v=20261205-manager-download"></script>
 </body>
 </html>
