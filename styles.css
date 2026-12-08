@@ -346,6 +346,8 @@ footer { padding: 34px 0; color: #8e8578; border-top: 1px solid #3f382e; backgro
 .lightbox { width: min(1180px, 94vw); max-height: 92vh; padding: 6px; border: 1px solid #9d835d; background: #0c0b09; box-shadow: 0 30px 90px #000; }
 .lightbox::backdrop { background: rgba(0,0,0,.88); backdrop-filter: blur(5px); }
 .lightbox img { max-height: calc(92vh - 12px); margin: auto; }
+.maintenance-figure img[src$="sea-maintenance-20261209-zh.png"],
+.lightbox img[src$="sea-maintenance-20261209-zh.png"] { width: 100%; height: auto; aspect-ratio: 1040 / 212; object-fit: cover; object-position: center; }
 .lightbox-close { position: fixed; top: 18px; right: 24px; z-index: 2; width: 42px; height: 42px; color: white; border: 1px solid #8d7655; background: rgba(20,18,15,.92); cursor: pointer; font-size: 26px; }
 .toast { position: fixed; z-index: 300; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; color: #221a0e; background: #ead59f; border: 1px solid #fff0be; padding: 9px 16px; box-shadow: 0 8px 30px #000; transition: .2s ease; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }

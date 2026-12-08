@@ -1,13 +1,36 @@
 {
   "schema_version": 1,
-  "feed_revision": 33,
-  "generated_at": "2026-12-01T07:53:18.620Z",
+  "feed_revision": 34,
+  "generated_at": "2026-12-08T07:45:02.563Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
     "feed_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/data/notices.json"
   },
   "notices": [
+    {
+      "id": "sea-event-2026-12-08-can-this-heart-be-translated",
+      "revision": 1,
+      "status": "published",
+      "category": "sea_event",
+      "category_label": "SEA 活動",
+      "server_scope": "SEA",
+      "sea_release_status": "confirmed",
+      "title": "2026 這份心意能傳達嗎？",
+      "summary": "完成 Puppy 的每日任務，領取每日與累計獎勵。",
+      "content_text": "Can This Heart Be Translated?\n\n2026 這份心意能傳達嗎？\n\n拓荒者們，世界動物權利日活動將於 12 月 9 日例行維修後開始，為期 3 週。\n\n開始 2026年12月9日 SEA 例行維修後\n結束 2026年12月30日 SEA 例行維修時\n\n所有家族皆可參加。進入城鎮後會收到活動任務郵件，前往立普圖衛市民中心與 NPC「Puppy」對話即可進行任務。\n\n每日活動任務獎勵\n\n每次完成每日活動任務可獲得下列道具。\n\n道具 數量\n\n活動用靈魂水晶 2\n\nSuperior A 經驗值卡片 10\n\n任務累計完成獎勵\n\n任務完成達指定次數時，另可取得對應獎勵。\n\n完成次數 道具 數量\n\n1 活動用進階名人卡片 3\n\n2 活動用家族大廳增加許可證 5\n\n3 活動用莎拉之淚 1\n\n6 活動用星星的眼淚 1\n\n7 Superior B 經驗值卡片 10\n\n11 收藏用神聖角色卡箱兌換券 1\n\n12 神祕魯道夫人偶（7 天） 1\n\n13 活動用5大元素武器召喚石 1\n\n夏希漢化｜非官方繁體中文整理\n查看 SEA 官方原文公告",
+      "published_at": null,
+      "published_date": "2026-12-08",
+      "published_precision": "date",
+      "updated_at": "2026-12-08T07:45:02.563Z",
+      "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/can-this-heart-be-translated-event/",
+      "source_url": "https://www.granadoespada.com/page/newsview.php?n=876",
+      "image_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/can-this-heart-be-translated-event/assets/hero.jpg",
+      "important": false,
+      "expires_at": "2026-12-30T13:00:00+08:00",
+      "withdrawn_at": null,
+      "content_hash": "sha256:9d4400ee0860af3666952375fa241627732a0bb6f035f2ddc04117438e78110a"
+    },
     {
       "id": "sea-event-2026-12-01-lucia-appreciation",
       "revision": 2,
@@ -515,9 +538,58 @@
       "content_hash": "sha256:7b8bdb5842e049a08e261debb57cfb0b94e83c27091944dbaf91a3c5012492e5"
     },
     {
-      "id": "sea-maintenance-2026-12-02",
+      "id": "sea-maintenance-2026-12-09",
       "revision": 1,
       "status": "published",
+      "category": "sea_maintenance",
+      "category_label": "SEA 維修",
+      "server_scope": "SEA",
+      "sea_release_status": "confirmed",
+      "title": "2026年12月9日 SEA 例行維修公告",
+      "summary": "世界動物權利日活動開始、露西亞冬季補給持券排名獎勵發放，並修正介面與技能問題。",
+      "content_text": "SGT／台灣時間 2026年12月9日 13:00～16:00\n\nEST／美國東部時間 2026年12月9日 00:00～03:00\n\nCET／歐洲中部時間 2026年12月9日 06:00～09:00\n\nSCHEDULED MAINTENANCE · 2026.12.09\n例行維修內容\n\n活動\n\n世界動物權利日活動「這份心意能傳達嗎？」開始（3 週）\n完成每日任務可領取獎勵。 夏希漢化繁中頁 · SEA 官方活動原文\n\n露西亞的冬季補給委託排名獎勵\n各伺服器持有「露西亞的冬季抽獎券」數量最多的前 3 名家族將獲贈禮物；持有的抽獎券將被刪除。 夏希漢化繁中頁 · SEA 官方活動原文\n\n「我想成為大人！」活動結束\n世界兒童日活動於本次維修結束。 夏希漢化繁中頁 · SEA 官方活動原文\n\n問題修正\n\n畫面／介面\n開啟「在地形上顯示技能範圍」選項時，部分地形未正確顯示技能範圍的問題已修正。\n\n技能／戰鬥\n角色拉達使用固有技能〈蓋亞〉時，部分增益技能被取消的問題已修正。\n\n其他\n與 NPC 對話文字過長時，對話遭截斷或選項未顯示的問題已修正。例如「卡斯提亞，基地 1」的裝備商人比利。\n\n系統維護\n官方將對內部伺服器與系統進行例行維護。\n\n查看 SEA 官方維修公告",
+      "published_at": null,
+      "published_date": "2026-12-08",
+      "published_precision": "date",
+      "updated_at": "2026-12-08T07:45:02.563Z",
+      "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/#maintenance",
+      "source_url": "https://www.granadoespada.com/page/newsview.php?n=877",
+      "image_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/assets/sea-maintenance-20261209-zh.png",
+      "important": false,
+      "expires_at": "2026-12-09T16:00:00+08:00",
+      "withdrawn_at": null,
+      "maintenance_windows": [
+        {
+          "timezone_code": "SGT",
+          "timezone_label": "台灣時間",
+          "date": "2026-12-09",
+          "start_time": "13:00",
+          "end_time": "16:00",
+          "display_text": "2026年12月9日 13:00～16:00"
+        },
+        {
+          "timezone_code": "EST",
+          "timezone_label": "美國東部時間",
+          "date": "2026-12-09",
+          "start_time": "00:00",
+          "end_time": "03:00",
+          "display_text": "2026年12月9日 00:00～03:00"
+        },
+        {
+          "timezone_code": "CET",
+          "timezone_label": "歐洲中部時間",
+          "date": "2026-12-09",
+          "start_time": "06:00",
+          "end_time": "09:00",
+          "display_text": "2026年12月9日 06:00～09:00"
+        }
+      ],
+      "content_hash": "sha256:94eec2c2d4cc0659e9ce83dd059161a3dcae011855155b8389d63cd68751451b"
+    },
+    {
+      "id": "sea-maintenance-2026-12-02",
+      "revision": 2,
+      "status": "withdrawn",
       "category": "sea_maintenance",
       "category_label": "SEA 維修",
       "server_scope": "SEA",
@@ -528,13 +600,13 @@
       "published_at": null,
       "published_date": "2026-12-01",
       "published_precision": "date",
-      "updated_at": "2026-12-01T07:49:17.589Z",
+      "updated_at": "2026-12-08T07:45:02.563Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/#maintenance",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=875",
       "image_url": null,
       "important": false,
       "expires_at": "2026-12-02T16:00:00+08:00",
-      "withdrawn_at": null,
+      "withdrawn_at": "2026-12-08T07:45:02.563Z",
       "maintenance_windows": [
         {
           "timezone_code": "SGT",
@@ -561,7 +633,7 @@
           "display_text": "2026年12月2日 06:00～09:00"
         }
       ],
-      "content_hash": "sha256:7b7796c6785d450fb7d7085eeb28451609d403114cc7a8a3bb72d9592e734f90"
+      "content_hash": "sha256:4db2df3c45680effff99e9dac0bd50fd96a43a4b55a60059f371adfebecc00c2"
     },
     {
       "id": "sea-maintenance-2026-11-25",
