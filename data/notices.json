@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_revision": 34,
-  "generated_at": "2026-12-08T07:45:02.563Z",
+  "feed_revision": 35,
+  "generated_at": "2026-12-08T08:59:42.572Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
@@ -10,7 +10,7 @@
   "notices": [
     {
       "id": "sea-event-2026-12-08-can-this-heart-be-translated",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "category": "sea_event",
       "category_label": "SEA 活動",
@@ -18,18 +18,18 @@
       "sea_release_status": "confirmed",
       "title": "2026 這份心意能傳達嗎？",
       "summary": "完成 Puppy 的每日任務，領取每日與累計獎勵。",
-      "content_text": "Can This Heart Be Translated?\n\n2026 這份心意能傳達嗎？\n\n拓荒者們，世界動物權利日活動將於 12 月 9 日例行維修後開始，為期 3 週。\n\n開始 2026年12月9日 SEA 例行維修後\n結束 2026年12月30日 SEA 例行維修時\n\n所有家族皆可參加。進入城鎮後會收到活動任務郵件，前往立普圖衛市民中心與 NPC「Puppy」對話即可進行任務。\n\n每日活動任務獎勵\n\n每次完成每日活動任務可獲得下列道具。\n\n道具 數量\n\n活動用靈魂水晶 2\n\nSuperior A 經驗值卡片 10\n\n任務累計完成獎勵\n\n任務完成達指定次數時，另可取得對應獎勵。\n\n完成次數 道具 數量\n\n1 活動用進階名人卡片 3\n\n2 活動用家族大廳增加許可證 5\n\n3 活動用莎拉之淚 1\n\n6 活動用星星的眼淚 1\n\n7 Superior B 經驗值卡片 10\n\n11 收藏用神聖角色卡箱兌換券 1\n\n12 神祕魯道夫人偶（7 天） 1\n\n13 活動用5大元素武器召喚石 1\n\n夏希漢化｜非官方繁體中文整理\n查看 SEA 官方原文公告",
+      "content_text": "Can This Heart Be Translated?\n\n2026 這份心意能傳達嗎？\n\n開拓者們，世界動物權利日活動將於 12 月 9 日例行維修後開始，為期 3 週。\n\n開始 2026年12月9日 SEA 例行維修後\n結束 2026年12月30日 SEA 例行維修時\n\n所有家族皆可參加。進入城鎮後會收到活動任務郵件，前往立普圖衛市民中心與 NPC「Puppy」對話即可進行任務。\n\n每日活動任務獎勵\n\n每次完成每日活動任務可獲得下列道具。\n\n道具 數量\n\n活動用靈魂水晶 2\n\nSuperior A 經驗值卡片 10\n\n任務累計完成獎勵\n\n任務完成達指定次數時，另可取得對應獎勵。\n\n完成次數 道具 數量\n\n1 活動用進階名人卡片 3\n\n2 活動用家族大廳增加許可證 5\n\n3 活動用莎拉之淚 1\n\n6 活動用星星的眼淚 1\n\n7 Superior B 經驗值卡片 10\n\n11 收藏用神聖角色卡箱兌換券 1\n\n12 神祕魯道夫人偶（7 天） 1\n\n13 活動用5大元素武器召喚石 1\n\n夏希漢化｜非官方繁體中文整理\n查看 SEA 官方原文公告",
       "published_at": null,
       "published_date": "2026-12-08",
       "published_precision": "date",
-      "updated_at": "2026-12-08T07:45:02.563Z",
+      "updated_at": "2026-12-08T08:59:42.572Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/can-this-heart-be-translated-event/",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=876",
       "image_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/can-this-heart-be-translated-event/assets/hero.jpg",
       "important": false,
       "expires_at": "2026-12-30T13:00:00+08:00",
       "withdrawn_at": null,
-      "content_hash": "sha256:9d4400ee0860af3666952375fa241627732a0bb6f035f2ddc04117438e78110a"
+      "content_hash": "sha256:befc76b956bd946fd401ab701d7ca925d473bcaa9ae38b6d8cf0021e49d90a87"
     },
     {
       "id": "sea-event-2026-12-01-lucia-appreciation",
