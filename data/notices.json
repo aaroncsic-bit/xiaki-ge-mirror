@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_revision": 40,
-  "generated_at": "2026-12-14T05:28:29.366Z",
+  "feed_revision": 41,
+  "generated_at": "2026-12-14T05:41:51.819Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
@@ -611,10 +611,10 @@
     },
     {
       "id": "sea-known-issue-2026-12-14-anniversary-token",
-      "revision": 3,
+      "revision": 4,
       "status": "published",
-      "category": "sea_maintenance",
-      "category_label": "SEA 維修",
+      "category": "sea_event",
+      "category_label": "SEA 活動",
       "server_scope": "SEA",
       "sea_release_status": "confirmed",
       "title": "20 週年開拓日誌代幣已知問題",
@@ -623,14 +623,14 @@
       "published_at": null,
       "published_date": "2026-12-14",
       "published_precision": "date",
-      "updated_at": "2026-12-14T05:28:29.366Z",
+      "updated_at": "2026-12-14T05:41:51.819Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-known-issue-20261214/",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=878",
       "image_url": null,
       "important": false,
       "expires_at": "2026-12-17T00:00:00+08:00",
       "withdrawn_at": null,
-      "content_hash": "sha256:46a19684f01b2bca48565ab34112da4c0dec4eebcfe69c1fca5d2f11c02b81c3"
+      "content_hash": "sha256:8b201f7a0d98ae3d2d141ce32a2cf3f2d11fb951d15437eb65bcf757a2e91e94"
     },
     {
       "id": "sea-maintenance-2026-12-02",

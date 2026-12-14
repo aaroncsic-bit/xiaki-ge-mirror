@@ -36,8 +36,8 @@ const CATEGORY_CONFIG = {
 };
 
 // The current manager has no Known Issues category. Keep the website label and
-// detail page intact, but deliver these articles through its SEA maintenance tab.
-const FEED_CATEGORY_OVERRIDES = { sea_known_issue: 'sea_maintenance' };
+// detail page intact, but deliver these articles through its SEA activity tab.
+const FEED_CATEGORY_OVERRIDES = { sea_known_issue: 'sea_event' };
 
 function decodeHtml(value = '') {
   const named = {

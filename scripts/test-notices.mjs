@@ -15,13 +15,13 @@ const initialFeed = buildFeed({
 });
 
 assert.equal(initialFeed.notices.length, 26, '應轉換 26 篇目前公告');
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 12);
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 13);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 12);
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 2);
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 1);
 assert.ok(initialFeed.notices.every(notice => notice.category !== 'sea_known_issue'));
 const officialIssue = initialFeed.notices.find(notice => notice.id === 'sea-known-issue-2026-12-14-anniversary-token');
-assert.equal(officialIssue.category, 'sea_maintenance');
-assert.equal(officialIssue.category_label, 'SEA 維修');
+assert.equal(officialIssue.category, 'sea_event');
+assert.equal(officialIssue.category_label, 'SEA 活動');
 assert.equal(officialIssue.url, 'https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-known-issue-20261214/');
 assert.equal(officialIssue.server_scope, 'SEA');
 assert.equal(officialIssue.sea_release_status, 'confirmed');
@@ -90,19 +90,19 @@ assert.ok(initialFeed.notices.filter(notice => notice.category !== 'sea_maintena
 validateFeed(initialFeed);
 
 const previousKnownIssueFeed = structuredClone(initialFeed);
-previousKnownIssueFeed.feed_revision = 39;
+previousKnownIssueFeed.feed_revision = 40;
 const previousKnownIssue = previousKnownIssueFeed.notices.find(notice => notice.id === officialIssue.id);
-previousKnownIssue.category = 'sea_known_issue';
-previousKnownIssue.category_label = 'SEA 已知問題';
-previousKnownIssue.revision = 2;
+previousKnownIssue.category = 'sea_maintenance';
+previousKnownIssue.category_label = 'SEA 維修';
+previousKnownIssue.revision = 3;
 const compatibleFeed = buildFeed({
   rootDir,
   indexHtml: originalHtml,
   previousFeed: previousKnownIssueFeed,
   now: '2026-12-14T05:30:00.000Z'
 });
-assert.equal(compatibleFeed.feed_revision, 40);
-assert.equal(compatibleFeed.notices.find(notice => notice.id === officialIssue.id).revision, 3);
+assert.equal(compatibleFeed.feed_revision, 41);
+assert.equal(compatibleFeed.notices.find(notice => notice.id === officialIssue.id).revision, 4);
 assert.ok(compatibleFeed.notices.filter(notice => notice.id !== officialIssue.id)
   .every(notice => notice.revision === 1), '其他已讀公告不得因分類相容修正而增加修訂版號');
 assert.ok(compatibleFeed.notices.every(notice => notice.category !== 'sea_known_issue'));
