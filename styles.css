@@ -233,6 +233,12 @@ code { font-family: Consolas, "SFMono-Regular", monospace; }
 .restore-grid > div + div { padding-left: 28px; border-left: 1px solid #4f473c; }
 
 .issue-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.sea-issue-notice { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 42px; padding: 26px 30px; }
+.sea-issue-notice h3 { margin: 6px 0; font-size: 23px; }
+.sea-issue-notice p { margin: 0; color: #c7bbaa; }
+.sea-issue-notice .game-button { flex: none; }
+.issue-group-title { margin: 0 0 4px; font-size: 22px; }
+.issue-group-desc { margin: 0 0 18px; color: #afa596; }
 .issue-card { overflow: hidden; }
 .issue-card .image-button { border: 0; border-bottom: 1px solid #695a44; }
 .issue-card .image-button img { aspect-ratio: 16 / 9; }
@@ -457,3 +463,4 @@ footer { padding: 34px 0; color: #8e8578; border-top: 1px solid #3f382e; backgro
 .launch-steps .image-button {width:min(100%,350px)}
 .guide-section {margin-block:56px;scroll-margin-top:95px}
 @media(max-width:740px){.manager-hero,.launch-steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:740px){.sea-issue-notice{flex-direction:column;align-items:stretch;padding:22px}.sea-issue-notice .game-button{width:100%}}

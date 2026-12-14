@@ -18,6 +18,11 @@ const CATEGORY_CONFIG = {
     serverScope: 'SEA',
     seaReleaseStatus: 'confirmed'
   },
+  sea_known_issue: {
+    label: 'SEA 已知問題',
+    serverScope: 'SEA',
+    seaReleaseStatus: 'confirmed'
+  },
   sea_maintenance: {
     label: 'SEA 維修',
     serverScope: 'SEA',
