@@ -1,0 +1,30 @@
+.article-heading h1 { white-space: normal; font-size: clamp(2rem, 4.5vw, 3.75rem); }
+.article-heading .lead { margin: 1.4rem 0 .5rem; font-size: 1.12rem; color: #3b444b; }
+.article-heading .source-note { margin: 0; font-size: .88rem; color: var(--muted); }
+.article-heading a, .article-footer a { color: #9f4915; }
+.page-nav { display: flex; flex-wrap: wrap; gap: .55rem; padding: 1.15rem clamp(32px, 7vw, 90px); border-bottom: 1px solid var(--line); }
+.page-nav a { padding: .35rem .7rem; border: 1px solid #d8c9bb; color: #754116; text-decoration: none; font-size: .91rem; }
+.page-nav a:hover, .page-nav a:focus-visible { background: #f7eee7; }
+.content-section h2.section-banner { margin: 0 calc(clamp(32px, 7vw, 90px) * -1) 2rem; }
+.content-section h3 { margin: 2.2rem 0 .7rem; }
+.prose table { min-width: 740px; width: 100%; font-size: .9rem; line-height: 1.55; font-variant-numeric: tabular-nums; }
+.prose th, .prose td { padding: .8em .7em; vertical-align: top; white-space: normal; }
+.prose td:first-child { min-width: 110px; font-weight: 600; }
+.prose td:nth-child(2) { min-width: 175px; }
+#channeling table { min-width: 900px; }
+#formula table { min-width: 850px; }
+.table-scroll { max-height: 72vh; overflow: auto; }
+.table-scroll tr:first-child th { position: sticky; top: 0; z-index: 1; }
+.costume { max-width: 726px; margin: 2rem auto; border: 1px solid var(--line); }
+.costume img { width: 100%; height: auto; }
+.costume figcaption { padding: .75rem; text-align: center; font-size: .9rem; color: var(--muted); }
+.article-footer { display: flex; gap: 1.5rem; border-top: 1px solid var(--line); }
+@media (max-width: 600px) {
+  .site-header__inner { align-items: start; flex-direction: column; justify-content: center; padding-block: 1rem; gap: .2rem; }
+  .article-shell { width: min(100%, calc(100% - 20px)); }
+  .article-heading, .intro, .content-section, .article-footer { padding: 2rem 1.2rem; }
+  .content-section h2.section-banner { margin-inline: -1.2rem; }
+  .page-nav { padding-inline: 1.2rem; }
+  .prose table { font-size: .85rem; }
+  .article-footer { flex-direction: column; gap: .5rem; }
+}

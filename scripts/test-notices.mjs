@@ -14,9 +14,9 @@ const initialFeed = buildFeed({
   now: '2026-10-28T10:00:00.000Z'
 });
 
-assert.equal(initialFeed.notices.length, 24, '應轉換 24 篇目前公告');
+assert.equal(initialFeed.notices.length, 25, '應轉換 25 篇目前公告');
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 12);
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 11);
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 12);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 1);
 assert.ok(initialFeed.notices.every(notice => notice.revision === 1));
 assert.ok(initialFeed.notices.every(notice => notice.published_at === null));
@@ -162,7 +162,7 @@ const withdrawnFeed = buildFeed({
   now: '2026-10-14T13:00:00.000Z'
 });
 const withdrawnNotice = withdrawnFeed.notices.find(notice => notice.id === escapedId);
-assert.equal(withdrawnFeed.notices.length, 24, '撤回公告應保留墓碑紀錄');
+assert.equal(withdrawnFeed.notices.length, 25, '撤回公告應保留墓碑紀錄');
 assert.equal(withdrawnNotice.revision, 3, '撤回時應再次增加修訂版號');
 assert.equal(withdrawnNotice.status, 'withdrawn');
 assert.equal(withdrawnNotice.withdrawn_at, '2026-10-14T13:00:00.000Z');
@@ -191,4 +191,4 @@ assert.equal(generalNotice.published_precision, 'datetime');
 assert.equal(generalNotice.published_at, '2026-10-14T21:00:00+08:00');
 validateFeed(allCategoryFeed);
 
-console.log('公告接口測試成功：24 篇轉換、例行維修時間、舊資料遷移、未變更、修改、撤回、五種分類與日期精度規則均通過。');
+console.log('公告接口測試成功：25 篇轉換、例行維修時間、舊資料遷移、未變更、修改、撤回、五種分類與日期精度規則均通過。');

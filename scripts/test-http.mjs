@@ -8,6 +8,11 @@ const expectedPaths = [
   '/',
   '/data/notices.json',
   '/data/notices.schema.json',
+  '/december-2026-battle-update/',
+  '/december-2026-battle-update/styles.css',
+  ...['01-zh', '02-zh', '03-zh', '04-zh', '05-zh', '06-zh'].map(name => `/december-2026-battle-update/assets/${name}.webp`),
+  '/december-2026-battle-update/assets/07.jpg',
+  '/december-2026-battle-update/assets/08.jpg',
   '/baselrane-family-renewal/',
   '/baselrane-family-renewal/styles.css',
   ...['family', 'sisters', 'joshua', 'issac', 'card'].map(name => `/baselrane-family-renewal/assets/${name}.webp`),
@@ -106,14 +111,14 @@ try {
     throw new Error('notices.json 的 Content-Type 不是 application/json。');
   }
   const feed = await feedResponse.json();
-  if (feed.schema_version !== 1 || feed.notices.length !== 34) {
+  if (feed.schema_version !== 1 || feed.notices.length !== 35) {
     throw new Error('HTTP 取得的公告 JSON 結構或數量錯誤。');
   }
 
   const schema = await (await fetch(`${baseUrl}/data/notices.schema.json`)).json();
   if (schema.title !== '夏希漢化公告 Feed') throw new Error('公告 schema 無法正確讀取。');
 
-  console.log('本機 HTTP 測試成功：首頁、SEA 活動頁、韓版子頁、繁中配圖、BLACKOUT素材、34 篇公告 JSON 與 schema 均可正常讀取。');
+  console.log('本機 HTTP 測試成功：首頁、SEA 活動頁、韓版子頁、繁中配圖、BLACKOUT素材、35 篇公告 JSON 與 schema 均可正常讀取。');
 } finally {
   await new Promise(resolve => server.close(resolve));
 }
