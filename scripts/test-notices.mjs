@@ -17,12 +17,22 @@ const initialFeed = buildFeed({
 assert.equal(initialFeed.notices.length, 26, '應轉換 26 篇目前公告');
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 12);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 12);
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 1);
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_known_issue').length, 1);
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 2);
+assert.ok(initialFeed.notices.every(notice => notice.category !== 'sea_known_issue'));
 const officialIssue = initialFeed.notices.find(notice => notice.id === 'sea-known-issue-2026-12-14-anniversary-token');
+assert.equal(officialIssue.category, 'sea_maintenance');
+assert.equal(officialIssue.category_label, 'SEA 維修');
+assert.equal(officialIssue.url, 'https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-known-issue-20261214/');
+assert.equal(officialIssue.server_scope, 'SEA');
+assert.equal(officialIssue.sea_release_status, 'confirmed');
+assert.ok(!('maintenance_windows' in officialIssue), '已知問題不得捏造維修時段');
 assert.equal(officialIssue.source_url, 'https://www.granadoespada.com/page/newsview.php?n=878');
 assert.ok(officialIssue.content_text.includes('1：1'));
 assert.equal(officialIssue.expires_at, '2026-12-17T00:00:00+08:00');
+const battleUpdate = initialFeed.notices.find(notice => notice.id === 'kr-2026-12-11-battle-experience-update');
+assert.equal(battleUpdate.category, 'kr_update');
+assert.equal(battleUpdate.status, 'published');
+assert.equal(battleUpdate.url, 'https://aaroncsic-bit.github.io/xiaki-ge-mirror/december-2026-battle-update/');
 assert.ok(originalHtml.indexOf('id="maintenance"') < originalHtml.indexOf('id="official-issues"'));
 assert.ok(originalHtml.indexOf('id="official-issues"') < originalHtml.indexOf('id="feedback"'));
 assert.ok(originalHtml.includes('<a href="#official-issues">官方已知問題</a>'));
@@ -78,6 +88,24 @@ assert.deepEqual(initialMaintenance.maintenance_windows, [
 ]);
 assert.ok(initialFeed.notices.filter(notice => notice.category !== 'sea_maintenance').every(notice => !('maintenance_windows' in notice)));
 validateFeed(initialFeed);
+
+const previousKnownIssueFeed = structuredClone(initialFeed);
+previousKnownIssueFeed.feed_revision = 39;
+const previousKnownIssue = previousKnownIssueFeed.notices.find(notice => notice.id === officialIssue.id);
+previousKnownIssue.category = 'sea_known_issue';
+previousKnownIssue.category_label = 'SEA 已知問題';
+previousKnownIssue.revision = 2;
+const compatibleFeed = buildFeed({
+  rootDir,
+  indexHtml: originalHtml,
+  previousFeed: previousKnownIssueFeed,
+  now: '2026-12-14T05:30:00.000Z'
+});
+assert.equal(compatibleFeed.feed_revision, 40);
+assert.equal(compatibleFeed.notices.find(notice => notice.id === officialIssue.id).revision, 3);
+assert.ok(compatibleFeed.notices.filter(notice => notice.id !== officialIssue.id)
+  .every(notice => notice.revision === 1), '其他已讀公告不得因分類相容修正而增加修訂版號');
+assert.ok(compatibleFeed.notices.every(notice => notice.category !== 'sea_known_issue'));
 
 const legacyFeed = structuredClone(initialFeed);
 delete legacyFeed.notices.find(notice => notice.id === maintenanceId).maintenance_windows;
@@ -199,4 +227,4 @@ assert.equal(generalNotice.published_precision, 'datetime');
 assert.equal(generalNotice.published_at, '2026-10-14T21:00:00+08:00');
 validateFeed(allCategoryFeed);
 
-console.log('公告接口測試成功：26 篇轉換、例行維修時間、舊資料遷移、未變更、修改、撤回、六種分類與日期精度規則均通過。');
+console.log('公告接口測試成功：26 篇轉換、已知問題映射、例行維修時間、舊資料遷移、未變更、修改、撤回、五種管理器分類與日期精度規則均通過。');

@@ -68,7 +68,7 @@
         "revision": { "type": "integer", "minimum": 1 },
         "status": { "enum": ["published", "withdrawn"] },
         "category": {
-          "enum": ["kr_update", "sea_event", "sea_known_issue", "sea_maintenance", "xiaki_general", "xiaki_release"]
+          "enum": ["kr_update", "sea_event", "sea_maintenance", "xiaki_general", "xiaki_release"]
         },
         "category_label": { "type": "string" },
         "server_scope": { "enum": ["KR", "SEA", "XIAXI"] },

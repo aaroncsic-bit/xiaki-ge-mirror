@@ -18,11 +18,6 @@ const CATEGORY_CONFIG = {
     serverScope: 'SEA',
     seaReleaseStatus: 'confirmed'
   },
-  sea_known_issue: {
-    label: 'SEA 已知問題',
-    serverScope: 'SEA',
-    seaReleaseStatus: 'confirmed'
-  },
   sea_maintenance: {
     label: 'SEA 維修',
     serverScope: 'SEA',
@@ -39,6 +34,10 @@ const CATEGORY_CONFIG = {
     seaReleaseStatus: 'not_applicable'
   }
 };
+
+// The current manager has no Known Issues category. Keep the website label and
+// detail page intact, but deliver these articles through its SEA maintenance tab.
+const FEED_CATEGORY_OVERRIDES = { sea_known_issue: 'sea_maintenance' };
 
 function decodeHtml(value = '') {
   const named = {
@@ -166,12 +165,13 @@ function extractCurrentNotices(rootDir, indexHtml) {
     const attributes = parseAttributes(match[1]);
     const body = match[2];
     const id = attributes['data-notice-id'];
-    const category = attributes['data-notice-category'];
+    const siteCategory = attributes['data-notice-category'];
+    const category = FEED_CATEGORY_OVERRIDES[siteCategory] || siteCategory;
     const categoryConfig = CATEGORY_CONFIG[category];
     if (!categoryConfig) throw new Error(`公告 ${id} 使用未知分類：${category}`);
 
     const href = firstAttribute(body, 'a', 'href');
-    const detailPath = category === 'sea_maintenance' ? null : localDetailPath(rootDir, href);
+    const detailPath = siteCategory === 'sea_maintenance' ? null : localDetailPath(rootDir, href);
     const detailText = detailPath ? extractMainText(readFileSync(detailPath, 'utf8')) : null;
     const status = attributes['data-notice-status'] || 'published';
     const title = attributes['data-notice-title'] || firstElementText(body, 'h3');
@@ -180,7 +180,7 @@ function extractCurrentNotices(rootDir, indexHtml) {
     const publishedDate = attributes['data-notice-published-date'] || publishedAt?.slice(0, 10) || firstAttribute(body, 'time', 'datetime')?.slice(0, 10) || null;
     const sourceUrl = attributes['data-notice-source-url'] || null;
     const imageSrc = firstAttribute(body, 'img', 'src');
-    const maintenanceWindows = category === 'sea_maintenance' ? extractMaintenanceWindows(body) : null;
+    const maintenanceWindows = siteCategory === 'sea_maintenance' ? extractMaintenanceWindows(body) : null;
 
     if (!id || !title || !summary || !publishedDate) {
       throw new Error(`公告資料不完整：${id || '(缺少 ID)'}`);
@@ -201,7 +201,7 @@ function extractCurrentNotices(rootDir, indexHtml) {
       published_date: publishedDate,
       published_precision: publishedAt ? 'datetime' : 'date',
       updated_at: null,
-      url: category === 'sea_maintenance' ? new URL('#maintenance', SITE_URL).href : toPublicUrl(href) || SITE_URL,
+      url: siteCategory === 'sea_maintenance' ? new URL('#maintenance', SITE_URL).href : toPublicUrl(href) || SITE_URL,
       source_url: sourceUrl,
       image_url: toPublicUrl(imageSrc),
       important: attributes['data-notice-important'] === 'true',
@@ -320,7 +320,7 @@ export function validateFeed(feed) {
     if (notice.server_scope === 'SEA' && notice.sea_release_status !== 'confirmed') {
       throw new Error(`SEA 公告 ${notice.id} 必須標記為 confirmed。`);
     }
-    if (notice.category === 'sea_maintenance') {
+    if (notice.category === 'sea_maintenance' && 'maintenance_windows' in notice) {
       const expectedCodes = ['SGT', 'EST', 'CET'];
       if (!Array.isArray(notice.maintenance_windows) || notice.maintenance_windows.length !== expectedCodes.length) {
         throw new Error(`SEA 維修公告 ${notice.id} 必須包含 SGT、EST、CET 三組維修時間。`);
@@ -336,7 +336,9 @@ export function validateFeed(feed) {
           throw new Error(`SEA 維修公告 ${notice.id} 的維修時間格式錯誤。`);
         }
       }
-    } else if ('maintenance_windows' in notice) {
+    } else if (notice.category === 'sea_maintenance' && notice.url === new URL('#maintenance', SITE_URL).href) {
+      throw new Error(`SEA 維修公告 ${notice.id} 缺少 SGT、EST、CET 三組維修時間。`);
+    } else if (notice.category !== 'sea_maintenance' && 'maintenance_windows' in notice) {
       throw new Error(`非 SEA 維修公告 ${notice.id} 不應包含 maintenance_windows。`);
     }
     if (!/^sha256:[a-f0-9]{64}$/.test(notice.content_hash || '')) throw new Error(`公告 ${notice.id} 的內容雜湊錯誤。`);
