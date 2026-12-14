@@ -110,9 +110,10 @@ const navLinks = [...document.querySelectorAll('#main-nav a')];
 function updateActiveNavigation() {
   const headerHeight = document.querySelector('.topbar')?.offsetHeight || 0;
   const marker = scrollY + headerHeight + Math.min(innerHeight * .24, 150);
-  let current = observedSections[0];
+  const visibleSections = observedSections.filter(section => !section.hidden);
+  let current = visibleSections[0];
 
-  observedSections.forEach(section => {
+  visibleSections.forEach(section => {
     if (section.offsetTop <= marker) current = section;
   });
 
@@ -125,6 +126,37 @@ addEventListener('scroll', updateActiveNavigation, { passive: true });
 addEventListener('resize', updateActiveNavigation);
 addEventListener('hashchange', updateActiveNavigation);
 updateActiveNavigation();
+
+const officialIssues = document.querySelector('#official-issues');
+const officialIssuesLink = nav.querySelector('a[href="#official-issues"]');
+let officialIssuesTimer;
+
+function updateOfficialIssues() {
+  if (!officialIssues) return;
+  const now = Date.now();
+  let nextExpiry = Infinity;
+  const notices = [...officialIssues.querySelectorAll('[data-notice-expires-at]')];
+
+  notices.forEach(notice => {
+    const expiresAt = Date.parse(notice.dataset.noticeExpiresAt);
+    notice.hidden = Number.isFinite(expiresAt) && now >= expiresAt;
+    if (!notice.hidden && Number.isFinite(expiresAt)) nextExpiry = Math.min(nextExpiry, expiresAt);
+  });
+
+  officialIssues.hidden = notices.length === 0 || notices.every(notice => notice.hidden);
+  if (officialIssuesLink) officialIssuesLink.hidden = officialIssues.hidden;
+  updateActiveNavigation();
+
+  clearTimeout(officialIssuesTimer);
+  if (Number.isFinite(nextExpiry)) {
+    officialIssuesTimer = setTimeout(updateOfficialIssues, Math.min(nextExpiry - now + 50, 2147483647));
+  }
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) updateOfficialIssues();
+});
+updateOfficialIssues();
 
 const cardArchiveLimit = 6;
 const cardLayoutDemo = new URLSearchParams(location.search).get('card-demo') === '1';

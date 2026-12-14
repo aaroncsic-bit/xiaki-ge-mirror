@@ -22,6 +22,10 @@ assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_known
 const officialIssue = initialFeed.notices.find(notice => notice.id === 'sea-known-issue-2026-12-14-anniversary-token');
 assert.equal(officialIssue.source_url, 'https://www.granadoespada.com/page/newsview.php?n=878');
 assert.ok(officialIssue.content_text.includes('1：1'));
+assert.equal(officialIssue.expires_at, '2026-12-17T00:00:00+08:00');
+assert.ok(originalHtml.indexOf('id="maintenance"') < originalHtml.indexOf('id="official-issues"'));
+assert.ok(originalHtml.indexOf('id="official-issues"') < originalHtml.indexOf('id="feedback"'));
+assert.ok(originalHtml.includes('<a href="#official-issues">官方已知問題</a>'));
 assert.ok(initialFeed.notices.every(notice => notice.revision === 1));
 assert.ok(initialFeed.notices.every(notice => notice.published_at === null));
 assert.ok(initialFeed.notices.filter(notice => notice.server_scope === 'KR').every(notice => notice.sea_release_status === 'unconfirmed'));

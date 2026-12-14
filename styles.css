@@ -234,6 +234,7 @@ code { font-family: Consolas, "SFMono-Regular", monospace; }
 
 .issue-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .sea-issue-notice { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 42px; padding: 26px 30px; }
+.sea-issue-notice[hidden], #official-issues[hidden], #main-nav a[hidden] { display: none !important; }
 .sea-issue-notice h3 { margin: 6px 0; font-size: 23px; }
 .sea-issue-notice p { margin: 0; color: #c7bbaa; }
 .sea-issue-notice .game-button { flex: none; }
