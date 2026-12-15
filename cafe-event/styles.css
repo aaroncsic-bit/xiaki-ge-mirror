@@ -83,6 +83,8 @@ th:last-child, td:last-child { border-right: 0; }
 tr:last-child td { border-bottom: 0; }
 .stage-rewards tbody tr:last-child td { border-bottom: 1px solid #4a4033; }
 .stage-rewards tbody:last-child tr:last-child td, .stage-rewards tbody:last-child tr:last-child th { border-bottom: 0; }
+.stage-rewards th, .stage-rewards td { border-right-color: #8b7556; border-bottom-color: #8b7556; }
+.stage-rewards tbody tr:last-child td { border-bottom-color: #8b7556; }
 th { color: #f6e2c0; background: #33291e; font-weight: 700; letter-spacing: .04em; }
 td { background: #151310; }
 tbody tr:nth-child(even) td { background: #1a1713; }

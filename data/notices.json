@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_revision": 44,
-  "generated_at": "2026-12-15T12:10:23.799Z",
+  "feed_revision": 45,
+  "generated_at": "2026-12-15T12:28:29.447Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
@@ -79,7 +79,7 @@
     },
     {
       "id": "sea-event-2026-12-15-theia-observation-log",
-      "revision": 2,
+      "revision": 3,
       "status": "published",
       "category": "sea_event",
       "category_label": "SEA 活動",
@@ -87,18 +87,18 @@
       "sea_release_status": "confirmed",
       "title": "2026 提雅的觀察日誌",
       "summary": "蒐集怪物樣本，提升提雅好感度並領取獎勵。",
-      "content_text": "Astarte – Theia's Observation Log Event\n2026 提雅的觀察日誌\n收集五種怪物樣本，領取每日、累計完成及提雅好感度獎勵。\n\n所有家族皆可參加。\n開始 2026年12月16日 例行維護後\n結束 2026年12月30日 例行維護時\n\n參加方式與樣本\n進入城鎮後會收到活動任務郵件。前往立普圖衛噴泉與 NPC「提雅」對話，收集下列五種怪物樣本。\n任務道具 取得對象 所需數量\n人類型怪物樣本 人類型怪物 3\n不死型怪物樣本 不死型怪物 3\n惡魔型怪物樣本 惡魔型怪物 3\n無生物型怪物樣本 無生物型怪物 3\n野生動物型怪物樣本 野生動物型怪物 3\n\n每日及累計獎勵\n每日完成獎勵\n獎勵 數量\n活動用彩虹棒棒糖 3\n寵物飼料 3\n\n累計完成獎勵\n完成次數 獎勵 數量\n累計完成 3 次 活動用靈魂水晶 7\n累計完成 5 次 活動用家族大廳增加許可證 5\n累計完成 7 次 林頓的劇情代幣 100\n累計完成 10 次 活動用原初物質 2\n累計完成 12 次 活動用神聖角色卡箱交換券 1\n\n提雅好感度\n每完成一次任務，提雅好感度增加 10。第 5、7、9、11、13 天，提雅還會追加提問；不同回答會影響額外增加的好感度。\n好感度 獎勵 數量\n50 達人 G 經驗值卡片 20\n活動用全能力值安瓿 3\n100 名人 G 經驗值卡片 20\n活動用主宰藥水 3\n150 活動用自訂翅膀點數卡－100 3\n200 活動用高級大師卡片 1\n開拓地圖碎片 5\n250 活動用五大元素武器召喚石 1\n\n夏希漢化｜非官方繁體中文整理\n查看 SEA 官方原文公告",
+      "content_text": "Astarte – Theia's Observation Log Event\n2026 提雅的觀察日誌\n收集五種怪物樣本，領取每日、累計完成及提雅好感度獎勵。\n\n所有家族皆可參加。\n開始 2026年12月16日 例行維護後\n結束 2026年12月30日 例行維護時\n\n參加方式與樣本\n進入城鎮後會收到活動任務郵件。前往立普圖衛噴泉與 NPC「提雅」對話，收集下列五種怪物樣本。\n任務道具 取得對象 所需數量\n人類型怪物樣本 人類型怪物 3\n不死型怪物樣本 不死型怪物 3\n惡魔型怪物樣本 惡魔型怪物 3\n無生物型怪物樣本 無生物型怪物 3\n野生動物型怪物樣本 野生動物型怪物 3\n\n每日及累計獎勵\n每日完成獎勵\n獎勵 數量\n活動用彩虹棒棒糖 3\n寵物飼料 3\n\n累計完成獎勵\n完成次數 獎勵 數量\n累計完成 3 次 活動用靈魂水晶 7\n累計完成 5 次 活動用家族大廳增加許可證 5\n累計完成 7 次 林頓的劇情代幣 100\n累計完成 10 次 活動用原初物質 2\n累計完成 12 次 活動用神聖角色卡箱交換券 1\n\n提雅好感度\n每完成一次任務，提雅好感度增加 10。第 5、7、9、11、13 天，提雅還會追加提問；不同回答會影響額外增加的好感度。\n好感度 獎勵 數量\n50 達人 G 經驗值卡片 20\n活動用全能力藥劑 3\n100 名人 G 經驗值卡片 20\n活動用主宰藥水 3\n150 活動用自訂翅膀點數卡－100 3\n200 活動用高級大師卡片 1\n開拓地圖碎片 5\n250 活動用五大元素武器召喚石 1\n\n夏希漢化｜非官方繁體中文整理\n查看 SEA 官方原文公告",
       "published_at": null,
       "published_date": "2026-12-15",
       "published_precision": "date",
-      "updated_at": "2026-12-15T12:01:52.635Z",
+      "updated_at": "2026-12-15T12:28:29.447Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/theia-observation-log-event/",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=880",
       "image_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/theia-observation-log-event/assets/hero.jpg",
       "important": false,
       "expires_at": "2026-12-30T13:00:00+08:00",
       "withdrawn_at": null,
-      "content_hash": "sha256:d7617ffc811f7800e03222e2af2dd124277591e1ade6a41c09a1a039c0436893"
+      "content_hash": "sha256:7e3cbed66cfab4e30dc583620f04f0044595e77c2c3613acb7a6befeb68c0c55"
     },
     {
       "id": "sea-event-2026-12-15-limit-break-theia",
