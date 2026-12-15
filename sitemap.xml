@@ -2,10 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aaroncsic-bit.github.io/xiaki-ge-mirror/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://aaroncsic-bit.github.io/xiaki-ge-mirror/christmas-tree-decoration-event/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aaroncsic-bit.github.io/xiaki-ge-mirror/panfilo-turkey-dish-event/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aaroncsic-bit.github.io/xiaki-ge-mirror/santa-grabber-gift-event/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aaroncsic-bit.github.io/xiaki-ge-mirror/theia-observation-log-event/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aaroncsic-bit.github.io/xiaki-ge-mirror/limit-break-theia-event/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-known-issue-20261214/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://aaroncsic-bit.github.io/xiaki-ge-mirror/december-2026-battle-update/</loc>

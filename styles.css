@@ -268,6 +268,7 @@ code { font-family: Consolas, "SFMono-Regular", monospace; }
 .event-card .news-image--winter img { object-fit: cover; object-position: center 35%; }
 .event-card .news-image--camiel img { object-position: center 12%; }
 .event-card .news-image--battle img { object-position: center bottom; }
+.event-card .news-image--christmas-zh img { object-fit: cover; object-position: center center; transform: scale(1.25); }
 .event-card > div { position: relative; z-index: 2; padding: 22px; }
 .event-card time { color: #c79761; font: 700 12px Georgia, serif; letter-spacing: .1em; }
 .event-card h3 { margin: 5px 0; }
@@ -312,6 +313,11 @@ code { font-family: Consolas, "SFMono-Regular", monospace; }
 .maintenance-change p a { color: #efca7d; text-underline-offset: 3px; }
 .maintenance-change ul { margin: 8px 0 0; padding-left: 1.35em; color: #c9c0b0; }
 .maintenance-change li + li { margin-top: 6px; }
+.maintenance-change .maintenance-table { max-width: 100%; margin: 12px 0 18px; overflow-x: auto; }
+.maintenance-change .maintenance-table table { width: 100%; min-width: 520px; border-collapse: collapse; color: #e5d8bd; font-size: 14px; line-height: 1.55; }
+.maintenance-change .maintenance-table th, .maintenance-change .maintenance-table td { padding: 9px 11px; border: 1px solid #62523c; text-align: left; vertical-align: top; }
+.maintenance-change .maintenance-table th { background: #30271d; color: #f0d7a6; }
+.maintenance-change .maintenance-table tbody tr:nth-child(even) { background: rgba(255,255,255,.035); }
 .maintenance-note { margin-top: 12px !important; padding: 10px 12px; color: #dfbc82 !important; border-left: 2px solid #bd8c4e; background: rgba(111,74,35,.2); font-size: 13px; }
 .maintenance-figure { margin: 20px 0; }
 .maintenance-figure .image-button { width: 100%; cursor: zoom-in; background: #0b0a08; }

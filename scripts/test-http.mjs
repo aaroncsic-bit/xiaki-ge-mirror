@@ -39,6 +39,16 @@ const expectedPaths = [
   '/lucia-appreciation-event/assets/medal.png',
   '/can-this-heart-be-translated-event/',
   '/can-this-heart-be-translated-event/assets/hero.jpg',
+  '/limit-break-theia-event/',
+  '/limit-break-theia-event/assets/hero.jpg',
+  '/theia-observation-log-event/',
+  '/theia-observation-log-event/assets/hero.jpg',
+  '/santa-grabber-gift-event/',
+  '/santa-grabber-gift-event/assets/hero.jpg',
+  '/panfilo-turkey-dish-event/',
+  '/panfilo-turkey-dish-event/assets/hero.jpg',
+  '/christmas-tree-decoration-event/',
+  '/christmas-tree-decoration-event/assets/hero-zh.png',
   '/assets/sea-maintenance-20261209-zh.png',
   '/autumn-double-treat-event/',
   '/assets/sea-event-rewards.css',
@@ -112,14 +122,14 @@ try {
     throw new Error('notices.json 的 Content-Type 不是 application/json。');
   }
   const feed = await feedResponse.json();
-  if (feed.schema_version !== 1 || feed.notices.length !== 36) {
+  if (feed.schema_version !== 1 || feed.notices.length !== 42) {
     throw new Error('HTTP 取得的公告 JSON 結構或數量錯誤。');
   }
 
   const schema = await (await fetch(`${baseUrl}/data/notices.schema.json`)).json();
   if (schema.title !== '夏希漢化公告 Feed') throw new Error('公告 schema 無法正確讀取。');
 
-  console.log('本機 HTTP 測試成功：首頁、SEA 公告頁、韓版子頁、繁中配圖、BLACKOUT素材、36 篇公告 JSON 與 schema 均可正常讀取。');
+  console.log('本機 HTTP 測試成功：首頁、SEA 公告頁、韓版子頁、繁中配圖、BLACKOUT素材、42 篇公告 JSON 與 schema 均可正常讀取。');
 } finally {
   await new Promise(resolve => server.close(resolve));
 }

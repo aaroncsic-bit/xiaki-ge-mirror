@@ -14,8 +14,8 @@ const initialFeed = buildFeed({
   now: '2026-10-28T10:00:00.000Z'
 });
 
-assert.equal(initialFeed.notices.length, 26, '應轉換 26 篇目前公告');
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 13);
+assert.equal(initialFeed.notices.length, 31, '應轉換 31 篇目前公告');
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 18);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 12);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 1);
 assert.ok(initialFeed.notices.every(notice => notice.category !== 'sea_known_issue'));
@@ -39,15 +39,15 @@ assert.ok(originalHtml.includes('<a href="#official-issues">官方已知問題</
 assert.ok(initialFeed.notices.every(notice => notice.revision === 1));
 assert.ok(initialFeed.notices.every(notice => notice.published_at === null));
 assert.ok(initialFeed.notices.filter(notice => notice.server_scope === 'KR').every(notice => notice.sea_release_status === 'unconfirmed'));
-const maintenanceId = 'sea-maintenance-2026-12-09';
+const maintenanceId = 'sea-maintenance-2026-12-16';
 const initialMaintenance = initialFeed.notices.find(notice => notice.id === maintenanceId);
-assert.equal(initialMaintenance.source_url, 'https://www.granadoespada.com/page/newsview.php?n=877');
+assert.equal(initialMaintenance.source_url, 'https://www.granadoespada.com/page/newsview.php?n=884');
 assert.equal(initialMaintenance.important, false);
-assert.equal(initialMaintenance.expires_at, '2026-12-09T16:00:00+08:00');
-assert.equal(initialMaintenance.published_date, '2026-12-08');
-assert.ok(initialMaintenance.content_text.includes('這份心意能傳達嗎？'));
-assert.ok(initialMaintenance.content_text.includes('露西亞的冬季補給委託排名獎勵'));
-assert.ok(initialMaintenance.content_text.includes('我想成為大人！'));
+assert.equal(initialMaintenance.expires_at, '2026-12-16T16:00:00+08:00');
+assert.equal(initialMaintenance.published_date, '2026-12-15');
+assert.ok(initialMaintenance.content_text.includes('提雅'));
+assert.ok(initialMaintenance.content_text.includes('神器強化'));
+assert.ok(initialMaintenance.content_text.includes('聖誕樹裝飾'));
 const lorchEvent = initialFeed.notices.find(notice => notice.id === 'sea-event-2026-11-10-meister-lorch-demanding-customers');
 assert.equal(lorchEvent.category, 'sea_event');
 assert.ok(lorchEvent.content_text.includes('Superior B 經驗值卡片'));
@@ -64,26 +64,26 @@ assert.deepEqual(initialMaintenance.maintenance_windows, [
   {
     timezone_code: 'SGT',
     timezone_label: '台灣時間',
-    date: '2026-12-09',
+    date: '2026-12-16',
     start_time: '13:00',
     end_time: '16:00',
-    display_text: '2026年12月9日 13:00～16:00'
+    display_text: '2026年12月16日 13:00～16:00'
   },
   {
     timezone_code: 'EST',
     timezone_label: '美國東部時間',
-    date: '2026-12-09',
+    date: '2026-12-16',
     start_time: '00:00',
     end_time: '03:00',
-    display_text: '2026年12月9日 00:00～03:00'
+    display_text: '2026年12月16日 00:00～03:00'
   },
   {
     timezone_code: 'CET',
     timezone_label: '歐洲中部時間',
-    date: '2026-12-09',
+    date: '2026-12-16',
     start_time: '06:00',
     end_time: '09:00',
-    display_text: '2026年12月9日 06:00～09:00'
+    display_text: '2026年12月16日 06:00～09:00'
   }
 ]);
 assert.ok(initialFeed.notices.filter(notice => notice.category !== 'sea_maintenance').every(notice => !('maintenance_windows' in notice)));
@@ -145,8 +145,8 @@ assert.equal(lfFeed.feed_revision, 1, '換行格式不同不得增加 feed_revis
 assert.ok(lfFeed.notices.every(notice => notice.revision === 1), '換行格式不同不得增加公告修訂版號');
 
 const changedMaintenanceHtml = originalHtml.replace(
-  '2026年12月9日 13:00～16:00',
-  '2026年12月9日 13:05～16:00'
+  '2026年12月16日 13:00～16:00',
+  '2026年12月16日 13:05～16:00'
 );
 const changedMaintenanceFeed = buildFeed({
   rootDir,
@@ -160,7 +160,7 @@ assert.equal(changedMaintenance.maintenance_windows[0].start_time, '13:05');
 assert.ok(changedMaintenanceFeed.notices.filter(notice => notice.id !== maintenanceId).every(notice => notice.revision === 1));
 
 const missingTimezoneHtml = originalHtml.replace(
-  /\s*<p><strong>CET／歐洲中部時間<\/strong><time[^>]*>2026年12月9日 06:00～09:00<\/time><\/p>/,
+  /\s*<p><strong>CET／歐洲中部時間<\/strong><time[^>]*>2026年12月16日 06:00～09:00<\/time><\/p>/,
   ''
 );
 assert.throws(
@@ -198,7 +198,7 @@ const withdrawnFeed = buildFeed({
   now: '2026-10-14T13:00:00.000Z'
 });
 const withdrawnNotice = withdrawnFeed.notices.find(notice => notice.id === escapedId);
-assert.equal(withdrawnFeed.notices.length, 26, '撤回公告應保留墓碑紀錄');
+assert.equal(withdrawnFeed.notices.length, 31, '撤回公告應保留墓碑紀錄');
 assert.equal(withdrawnNotice.revision, 3, '撤回時應再次增加修訂版號');
 assert.equal(withdrawnNotice.status, 'withdrawn');
 assert.equal(withdrawnNotice.withdrawn_at, '2026-10-14T13:00:00.000Z');
@@ -227,4 +227,4 @@ assert.equal(generalNotice.published_precision, 'datetime');
 assert.equal(generalNotice.published_at, '2026-10-14T21:00:00+08:00');
 validateFeed(allCategoryFeed);
 
-console.log('公告接口測試成功：26 篇轉換、已知問題映射、例行維修時間、舊資料遷移、未變更、修改、撤回、五種管理器分類與日期精度規則均通過。');
+console.log('公告接口測試成功：31 篇轉換、已知問題映射、例行維修時間、舊資料遷移、未變更、修改、撤回、五種管理器分類與日期精度規則均通過。');
