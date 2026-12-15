@@ -50,15 +50,15 @@ assert.ok(initialMaintenance.content_text.includes('神器強化'));
 assert.ok(initialMaintenance.content_text.includes('聖誕樹裝飾'));
 const lorchEvent = initialFeed.notices.find(notice => notice.id === 'sea-event-2026-11-10-meister-lorch-demanding-customers');
 assert.equal(lorchEvent.category, 'sea_event');
-assert.ok(lorchEvent.content_text.includes('Superior B 經驗值卡片'));
+assert.ok(lorchEvent.content_text.includes('卓越 B 經驗值卡片'));
 assert.ok(lorchEvent.content_text.includes('活動用法蘭諾武器召喚石'));
 const luciaEvent = initialFeed.notices.find(notice => notice.id === 'sea-event-2026-12-01-lucia-appreciation');
 assert.equal(luciaEvent.category, 'sea_event');
-assert.ok(luciaEvent.content_text.includes('Superior A 經驗值卡片'));
+assert.ok(luciaEvent.content_text.includes('卓越 A 經驗值卡片'));
 const heartEvent = initialFeed.notices.find(notice => notice.id === 'sea-event-2026-12-08-can-this-heart-be-translated');
 assert.equal(heartEvent.category, 'sea_event');
-assert.ok(heartEvent.content_text.includes('Superior B 經驗值卡片'));
-assert.ok(!initialMaintenance.content_text.includes('Superior A 經驗值卡片'));
+assert.ok(heartEvent.content_text.includes('卓越 B 經驗值卡片'));
+assert.ok(!initialMaintenance.content_text.includes('卓越 A 經驗值卡片'));
 assert.ok(!initialMaintenance.content_text.includes('EVENT GUIDE 01'), '維修公告不得誤用活動頁正文');
 assert.deepEqual(initialMaintenance.maintenance_windows, [
   {
