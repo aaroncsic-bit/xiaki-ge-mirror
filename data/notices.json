@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_revision": 43,
-  "generated_at": "2026-12-15T12:01:52.635Z",
+  "feed_revision": 44,
+  "generated_at": "2026-12-15T12:10:23.799Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
@@ -10,7 +10,7 @@
   "notices": [
     {
       "id": "sea-event-2026-12-15-christmas-tree-decoration",
-      "revision": 2,
+      "revision": 3,
       "status": "published",
       "category": "sea_event",
       "category_label": "SEA 活動",
@@ -18,18 +18,18 @@
       "sea_release_status": "confirmed",
       "title": "2026 聖誕樹裝飾",
       "summary": "西耶拉每日任務、票券商店與聖誕服裝。",
-      "content_text": "Christmas Tree Decoration Event\n2026 聖誕樹裝飾\n完成西耶拉的每日任務，使用票券兌換服裝、武器與其他獎勵。\n\n所有家族皆可參加。\n開始 2026年12月16日 例行維護後\n結束 2027年1月13日 例行維護時\n\n參加方式與每日獎勵\n進入城鎮後會收到活動任務郵件。前往立普圖衛中央廣場，向 NPC「西耶拉」接取每日任務。\n道具 數量\n2025 西耶拉商店票券 300\n達人 G 經驗值卡片 3\n聖誕紅襪（持續 30 分鐘；經驗值獲得量 +30%） 1\n\n官方票券名稱標示「2025」，此處依原文保留。\n\n西耶拉票券商店\n道具 數量 所需票券 購買上限\n西耶拉的服裝箱 1 1,000 3\n活動用莎拉之淚 1 200 3\n活動用星之淚滴 1 300 3\n活動用聖誕節－西洋劍 1 400 1\n活動用聖誕節－巨劍 1 400 1\n活動用聖誕節－法杖 1 400 1\n活動用聖誕幻想 1 400 1\n活動用武器造型召喚石－天使 1 400 1\n活動用武器造型召喚石－維吉拉 1 400 1\n活動用武器造型召喚石－開拓者 1 400 1\n活動用武器造型召喚石－元素 1 400 1\n活動用聖多德布蘭克服裝（女）召喚石 1 500 1\n活動用聖多德布蘭克服裝（男）召喚石 1 500 1\n活動用 38 等級武器箱 1 1,000 2\n活動用五大元素武器召喚石 1 1,500 2\n活動用法蘭諾武器召喚石 1 700 3\n活動用附魔安定劑（5 分鐘） 1 800 1\n活動用家族大廳增加許可證 1 200 10\n達人 G 經驗值卡片 1 10 10,000\n名人 G 經驗值卡片 1 10 10,000\n\n西耶拉服裝箱內容\n道具 可裝備角色 數量\n活動用皇家衛隊德爾菲娜年末服裝－正裝 Royal Guard Delfina 1\n活動用皇家衛隊德爾菲娜年末服裝－經典 Royal Guard Delfina 1\n活動用德爾菲娜年末服裝－正裝 Delfina 1\n活動用德爾菲娜年末服裝－經典 Delfina 1\n活動用高拉年末服裝－正裝 Gaura 1\n活動用高拉年末服裝－經典 Gaura 1\n活動用貝德爾年末服裝－正裝 Bedel 1\n活動用貝德爾年末服裝－經典 Bedel 1\n活動用Bianca 奇蹟冬季服裝 Bianca 1\n活動用Nicole 奇蹟冬季服裝 Nicole 1\n活動用Resistance JD 奇蹟冬季服裝 Resistance JD 1\n活動用Airheart 奇蹟冬季服裝 Harriot Airheart 1\n活動用Ellie / Ellie Craig 奇蹟冬季服裝 Ellie Ellie Craig 1\n活動用 Justice Glorier－Actif Cannon Shooter Claire Cutie Claire 1\n活動用 Justice Glorier－Laheine Christina 1\n活動用 Justice Glorier－Volonte Sirius 1\n活動用 Justice Glorier－Liberte Sergeant Barrol 1\n活動用 Classe Alta－大衣 Scavenger Yeganeh 1\n活動用 Classe Alta－夾克 Tom 1\n活動用 Classe Alta－禮服 Marie 1\n活動用雪之花服裝 Sakura Sakura Hime 1\n活動用聖誕 Nar服裝 Nar 1\n活動用雪花服裝 Lady Rachel Lead Manager Rachel 1\n活動用聖誕 Barrol服裝 Barrol 1\n活動用黑色聖誕 Barrol服裝 Barrol 1\n活動用Charmant 服裝 (Leona) Leona 1\n活動用Black Charmant 服裝 (Leona) Leona 1\n活動用Charmant 服裝 (Code Name L) Code Name L 1\n活動用Black Charmant 服裝 (Code Name L) Code Name L 1\n活動用Catherine 聖誕服裝 Catherine 1\n活動用Valeria 聖誕服裝 Valeria 1\n活動用Bernelli 聖誕服裝 Bernelli 1\n活動用Calyce 聖誕服裝 Calyce 1\n活動用Emilia 聖誕服裝 Emilia Emilia the Sage 1\n活動用Asoka 聖誕服裝 Asoka 1\n\n聖誕老人祝福手冊\n取得後即開始計時，持續 3 天。效果：攻擊怪物傷害 +15%、受到怪物傷害 −10%、攻擊速度 +10%。\n\n夏希漢化｜非官方繁體中文整理\n查看 SEA 官方原文公告",
+      "content_text": "SEA 聖誕樹裝飾活動\n2026 聖誕樹裝飾\n完成西耶拉的每日任務，使用票券兌換服裝、武器與其他獎勵。\n\n所有家族皆可參加。\n開始 2026年12月16日 例行維護後\n結束 2027年1月13日 例行維護時\n\n參加方式與每日獎勵\n進入城鎮後會收到活動任務郵件。前往立普圖衛中央廣場，向 NPC「西耶拉」接取每日任務。\n道具 數量\n2025 西耶拉商店票券 300\n達人 G 經驗值卡片 3\n聖誕紅襪（持續 30 分鐘；經驗值獲得量 +30%） 1\n\n官方票券名稱標示「2025」，此處依原文保留。\n\n西耶拉票券商店\n道具 數量 所需票券 購買上限\n西耶拉的服裝箱 1 1,000 3\n活動用莎拉之淚 1 200 3\n活動用星之淚滴 1 300 3\n活動用聖誕節－西洋劍 1 400 1\n活動用聖誕節－巨劍 1 400 1\n活動用聖誕節－法杖 1 400 1\n活動用聖誕幻想 1 400 1\n活動用武器造型召喚石－天使 1 400 1\n活動用武器造型召喚石－維吉拉 1 400 1\n活動用武器造型召喚石－開拓者 1 400 1\n活動用武器造型召喚石－元素 1 400 1\n活動用聖多德布蘭克服裝（女）召喚石 1 500 1\n活動用聖多德布蘭克服裝（男）召喚石 1 500 1\n活動用 38 等級武器箱 1 1,000 2\n活動用五大元素武器召喚石 1 1,500 2\n活動用法蘭諾武器召喚石 1 700 3\n活動用附魔安定劑（5 分鐘） 1 800 1\n活動用家族大廳增加許可證 1 200 10\n達人 G 經驗值卡片 1 10 10,000\n名人 G 經驗值卡片 1 10 10,000\n\n西耶拉服裝箱內容\n道具 可裝備角色 數量\n活動用皇家護衛德爾菲娜年末服裝－正裝 皇家護衛德爾菲娜 1\n活動用皇家護衛德爾菲娜年末服裝－經典 皇家護衛德爾菲娜 1\n活動用德爾菲娜年末服裝－正裝 德爾菲娜 1\n活動用德爾菲娜年末服裝－經典 德爾菲娜 1\n活動用卡烏拉年末服裝－正裝 卡烏拉 1\n活動用卡烏拉年末服裝－經典 卡烏拉 1\n活動用貝賽爾年末服裝－正裝 貝賽爾 1\n活動用貝賽爾年末服裝－經典 貝賽爾 1\n活動用碧昂卡奇蹟冬季服裝 碧昂卡 1\n活動用妮蔻奇蹟冬季服裝 妮蔻 1\n活動用反抗軍 JD 奇蹟冬季服裝 反抗軍 JD 1\n活動用哈里特・埃爾哈特奇蹟冬季服裝 哈里特・埃爾哈特 1\n活動用艾莉／艾莉・克雷格奇蹟冬季服裝 艾莉／艾莉・克雷格 1\n活動用榮耀正義－Actif 重炮射手克萊兒／俏麗克萊兒 1\n活動用榮耀正義－Laheine 克莉絲緹娜 1\n活動用榮耀正義－Volonte 天狼星 1\n活動用榮耀正義－Liberte 巴洛上士 1\n活動用貴族－大衣 清道夫葉嘉內 1\n活動用貴族－夾克 湯姆 1\n活動用貴族－洋裝 瑪莉 1\n活動用雪之花服裝 小櫻／小櫻公主 1\n活動用聖誕那勒服裝 那勒 1\n活動用雪花服裝 貴族公主瑞秋／前線隊長瑞秋 1\n活動用聖誕巴洛服裝 巴洛 1\n活動用黑色聖誕巴洛服裝 巴洛 1\n活動用聖誕裝飾（雷歐娜） 雷歐娜 1\n活動用黑色聖誕裝飾（雷歐娜） 雷歐娜 1\n活動用聖誕裝飾（代號 L） 代號 L 1\n活動用黑色聖誕裝飾（代號 L） 代號 L 1\n活動用凱瑟琳聖誕服裝 凱瑟琳 1\n活動用芭萊黎雅聖誕服裝 芭萊黎雅 1\n活動用貝勒瑞麗聖誕服裝 貝勒瑞麗 1\n活動用卡爾里聖誕服裝 卡爾里 1\n活動用艾蜜莉亞聖誕服裝 艾蜜莉亞／賢者艾蜜莉亞 1\n活動用明日香聖誕服裝 明日香 1\n\n※「Actif」、「Laheine」、「Volonte」、「Liberte」為造型款名，現有 GE 名詞資料尚無可靠的核定中文，因此保留原文。\n聖誕老人祝福手冊\n取得後即開始計時，持續 3 天。效果：攻擊怪物傷害 +15%、受到怪物傷害 −10%、攻擊速度 +10%。\n\n夏希漢化｜非官方繁體中文整理\n查看 SEA 官方原文公告",
       "published_at": null,
       "published_date": "2026-12-15",
       "published_precision": "date",
-      "updated_at": "2026-12-15T12:01:52.635Z",
+      "updated_at": "2026-12-15T12:10:23.799Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/christmas-tree-decoration-event/",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=883",
       "image_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/christmas-tree-decoration-event/assets/hero-zh.png",
       "important": false,
       "expires_at": "2027-01-13T13:00:00+08:00",
       "withdrawn_at": null,
-      "content_hash": "sha256:5ddc06dcd02dba3e845d5d2bc323955bd84950f82bdffe936dd5cce33e9409c5"
+      "content_hash": "sha256:47a4e5820874f80ef776b8cd23683376e2868918e41b31a6141364a318447fd5"
     },
     {
       "id": "sea-event-2026-12-15-panfilo-turkey-dish",
