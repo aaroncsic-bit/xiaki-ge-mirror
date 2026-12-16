@@ -135,10 +135,10 @@ function updateOfficialIssues() {
   if (!officialIssues) return;
   const now = Date.now();
   let nextExpiry = Infinity;
-  const notices = [...officialIssues.querySelectorAll('[data-notice-expires-at]')];
+  const notices = [...officialIssues.querySelectorAll('.sea-issue-notice')];
 
   notices.forEach(notice => {
-    const expiresAt = Date.parse(notice.dataset.noticeExpiresAt);
+    const expiresAt = notice.dataset.noticeExpiresAt ? Date.parse(notice.dataset.noticeExpiresAt) : NaN;
     notice.hidden = Number.isFinite(expiresAt) && now >= expiresAt;
     if (!notice.hidden && Number.isFinite(expiresAt)) nextExpiry = Math.min(nextExpiry, expiresAt);
   });
