@@ -45,7 +45,7 @@ assert.equal(initialMaintenance.source_url, 'https://www.granadoespada.com/page/
 assert.equal(initialMaintenance.important, false);
 assert.equal(initialMaintenance.expires_at, '2026-12-16T16:00:00+08:00');
 assert.equal(initialMaintenance.published_date, '2026-12-15');
-assert.ok(initialMaintenance.content_text.includes('提雅'));
+assert.ok(initialMaintenance.content_text.includes('緹雅'));
 assert.ok(initialMaintenance.content_text.includes('神器強化'));
 assert.ok(initialMaintenance.content_text.includes('聖誕樹裝飾'));
 const lorchEvent = initialFeed.notices.find(notice => notice.id === 'sea-event-2026-11-10-meister-lorch-demanding-customers');
