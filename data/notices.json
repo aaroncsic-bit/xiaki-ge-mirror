@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_revision": 51,
-  "generated_at": "2026-12-17T04:24:27.856Z",
+  "feed_revision": 52,
+  "generated_at": "2026-12-17T07:47:44.263Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
@@ -726,26 +726,26 @@
     },
     {
       "id": "sea-known-issue-2026-12-16-non-english-names",
-      "revision": 3,
+      "revision": 4,
       "status": "published",
       "category": "sea_maintenance",
       "category_label": "SEA 維修",
       "server_scope": "SEA",
       "sea_release_status": "confirmed",
-      "title": "非英文名稱顯示異常：12 月 17 日臨時維修",
-      "summary": "全伺服器台灣時間 13:00～13:30 臨時維修；官方公告 6 小時黃金時間增益與使用中道具延長 10 小時。",
-      "content_text": "TEMPORARY MAINTENANCE · DECEMBER 17, 2026\n\n非英文名稱顯示異常：12 月 17 日臨時維修\n\nSEA 官方更新原已知問題公告，公布全伺服器臨時維修時間與補償。\n\n目前已知問題\n\n使用英文以外語言的家族、黨派及角色名稱，可能顯示為亂碼或無法辨識的文字。\n\n官方將對所有伺服器進行短暫臨時維修，以處理上述問題。\n\n維修時間\n\n- SGT／台灣時間：2026 年 12 月 17 日 13:00～13:30\n\n- EST／美國東部時間：2026 年 12 月 17 日 00:00～00:30\n\n- CET／歐洲中部時間：2026 年 12 月 17 日 06:00～06:30\n\n全伺服器補償\n\n- 黃金時間增益：6 小時。\n\n- 所有使用中道具的使用時間延長 10 小時。\n\n遊戲中如遇問題，可透過 SEA 官方客服頁面 提交工單，說明遇到的情況。官方對造成的不便致歉。\n\n官方此版公告公布了維修時段，尚未公告修復已完成。本頁會依後續官方消息更新。\n\n查看 SEA 官方原文\n\n夏希漢化｜非官方繁體中文整理",
+      "title": "非英文名稱顯示異常：12 月 17 日臨時維修（已解決）",
+      "summary": "維修已完成；作者於遊戲內確認非英文名稱顯示恢復正常。官方公告另列 6 小時黃金時間增益與使用中道具延長 10 小時。",
+      "content_text": "TEMPORARY MAINTENANCE · DECEMBER 17, 2026\n\n非英文名稱顯示異常：12 月 17 日臨時維修（已解決）\n\n12 月 17 日臨時維修已完成；作者於遊戲內確認非英文名稱顯示恢復正常。\n\n問題與處理結果\n\n使用英文以外語言的家族、黨派及角色名稱，可能顯示為亂碼或無法辨識的文字。\n\n官方於 12 月 17 日安排全伺服器臨時維修處理上述問題；維修後作者已於遊戲內確認字元顯示恢復正常。\n\n維修時間\n\n- SGT／台灣時間：2026 年 12 月 17 日 13:00～13:30\n\n- EST／美國東部時間：2026 年 12 月 17 日 00:00～00:30\n\n- CET／歐洲中部時間：2026 年 12 月 17 日 06:00～06:30\n\n全伺服器補償\n\n- 黃金時間增益：6 小時。\n\n- 所有使用中道具的使用時間延長 10 小時。\n\n遊戲中如遇問題，可透過 SEA 官方客服頁面 提交工單，說明遇到的情況。官方對造成的不便致歉。\n\n已解決：作者於 12 月 17 日維修後在遊戲內確認非英文名稱顯示正常。此為遊戲內確認結果；SEA 官方原文目前仍是維修通知，尚未另行標記修復完成。\n\n查看 SEA 官方原文\n\n夏希漢化｜非官方繁體中文整理",
       "published_at": null,
       "published_date": "2026-12-16",
       "published_precision": "date",
-      "updated_at": "2026-12-17T04:24:27.856Z",
+      "updated_at": "2026-12-17T07:47:44.263Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-known-issue-20261216/",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=885",
       "image_url": null,
       "important": false,
       "expires_at": "2026-12-18T00:00:00+08:00",
       "withdrawn_at": null,
-      "content_hash": "sha256:f33d191771212051334e3edf7b34b29b3e150c2a74e7f05ba3624918bfb2372b"
+      "content_hash": "sha256:2d6dc107cdb40944ba51d068ef566e08d1771231e8ab90f1187b9c4152c62cf3"
     },
     {
       "id": "sea-known-issue-2026-12-14-anniversary-token",
