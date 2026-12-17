@@ -267,6 +267,9 @@ code { font-family: Consolas, "SFMono-Regular", monospace; }
 .event-card .news-image--blackout-detail img { object-fit: cover; object-position: center 65%; }
 .event-card .news-image--winter img { object-fit: cover; object-position: center 35%; }
 .event-card .news-image--camiel img { object-position: center 12%; }
+.event-card .news-image--melita { position: relative; }
+.event-card .news-image--melita img { object-position: center top; }
+.news-image--melita-caption { position: absolute; left: 10px; right: 10px; bottom: 5px; color: #f6d89c; font: 700 clamp(12px, 1.15vw, 18px)/1.25 "Noto Serif TC", "Microsoft JhengHei", serif; text-shadow: 0 2px 4px #122029, 0 0 6px #122029; }
 .event-card .news-image--battle img { object-position: center bottom; }
 .event-card .news-image--christmas-zh img { object-fit: cover; object-position: center center; transform: scale(1.25); }
 .event-card > div { position: relative; z-index: 2; padding: 22px; }

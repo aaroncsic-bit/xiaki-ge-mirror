@@ -14,10 +14,16 @@ const initialFeed = buildFeed({
   now: '2026-10-28T10:00:00.000Z'
 });
 
-assert.equal(initialFeed.notices.length, 32, '應轉換 32 篇目前公告');
+assert.equal(initialFeed.notices.length, 33, '應轉換 33 篇目前公告');
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 18);
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 12);
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 13);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 2);
+const melita = initialFeed.notices.find(notice => notice.id === 'kr-2026-12-17-melita');
+assert.equal(melita.category, 'kr_update');
+assert.equal(melita.status, 'published');
+assert.equal(melita.url, 'https://aaroncsic-bit.github.io/xiaki-ge-mirror/melita/');
+assert.equal(melita.server_scope, 'KR');
+assert.equal(melita.sea_release_status, 'unconfirmed');
 assert.ok(initialFeed.notices.every(notice => notice.category !== 'sea_known_issue'));
 const officialIssue = initialFeed.notices.find(notice => notice.id === 'sea-known-issue-2026-12-14-anniversary-token');
 assert.equal(officialIssue.category, 'sea_event');
@@ -209,7 +215,7 @@ const withdrawnFeed = buildFeed({
   now: '2026-10-14T13:00:00.000Z'
 });
 const withdrawnNotice = withdrawnFeed.notices.find(notice => notice.id === escapedId);
-assert.equal(withdrawnFeed.notices.length, 32, '撤回公告應保留墓碑紀錄');
+assert.equal(withdrawnFeed.notices.length, 33, '撤回公告應保留墓碑紀錄');
 assert.equal(withdrawnNotice.revision, 3, '撤回時應再次增加修訂版號');
 assert.equal(withdrawnNotice.status, 'withdrawn');
 assert.equal(withdrawnNotice.withdrawn_at, '2026-10-14T13:00:00.000Z');
@@ -238,4 +244,4 @@ assert.equal(generalNotice.published_precision, 'datetime');
 assert.equal(generalNotice.published_at, '2026-10-14T21:00:00+08:00');
 validateFeed(allCategoryFeed);
 
-console.log('公告接口測試成功：32 篇轉換、已知問題映射、例行維修時間、舊資料遷移、未變更、修改、撤回、五種管理器分類與日期精度規則均通過。');
+console.log('公告接口測試成功：33 篇轉換、已知問題映射、例行維修時間、舊資料遷移、未變更、修改、撤回、五種管理器分類與日期精度規則均通過。');

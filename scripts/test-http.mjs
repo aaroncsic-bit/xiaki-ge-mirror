@@ -6,6 +6,9 @@ import { fileURLToPath } from 'node:url';
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const expectedPaths = [
   '/',
+  '/melita/',
+  '/melita/styles.css',
+  '/melita/script.js',
   '/data/notices.json',
   '/data/notices.schema.json',
   '/sea-known-issue-20261214/',
@@ -123,14 +126,14 @@ try {
     throw new Error('notices.json 的 Content-Type 不是 application/json。');
   }
   const feed = await feedResponse.json();
-  if (feed.schema_version !== 1 || feed.notices.length !== 43) {
+  if (feed.schema_version !== 1 || feed.notices.length !== 44) {
     throw new Error('HTTP 取得的公告 JSON 結構或數量錯誤。');
   }
 
   const schema = await (await fetch(`${baseUrl}/data/notices.schema.json`)).json();
   if (schema.title !== '夏希漢化公告 Feed') throw new Error('公告 schema 無法正確讀取。');
 
-  console.log('本機 HTTP 測試成功：首頁、SEA 公告頁、韓版子頁、繁中配圖、BLACKOUT素材、43 篇公告 JSON 與 schema 均可正常讀取。');
+  console.log('本機 HTTP 測試成功：首頁、SEA 公告頁、韓版子頁、繁中配圖、BLACKOUT素材、44 篇公告 JSON 與 schema 均可正常讀取。');
 } finally {
   await new Promise(resolve => server.close(resolve));
 }
