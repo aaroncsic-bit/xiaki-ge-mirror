@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_revision": 50,
-  "generated_at": "2026-12-17T04:04:10.378Z",
+  "feed_revision": 51,
+  "generated_at": "2026-12-17T04:24:27.856Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
@@ -726,7 +726,7 @@
     },
     {
       "id": "sea-known-issue-2026-12-16-non-english-names",
-      "revision": 2,
+      "revision": 3,
       "status": "published",
       "category": "sea_maintenance",
       "category_label": "SEA 維修",
@@ -738,14 +738,14 @@
       "published_at": null,
       "published_date": "2026-12-16",
       "published_precision": "date",
-      "updated_at": "2026-12-17T04:04:10.378Z",
+      "updated_at": "2026-12-17T04:24:27.856Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-known-issue-20261216/",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=885",
       "image_url": null,
       "important": false,
-      "expires_at": null,
+      "expires_at": "2026-12-18T00:00:00+08:00",
       "withdrawn_at": null,
-      "content_hash": "sha256:cdf02623760f9955a9b75b5e30faf0f7e536d257b98be2a602214c3ce46843b3"
+      "content_hash": "sha256:f33d191771212051334e3edf7b34b29b3e150c2a74e7f05ba3624918bfb2372b"
     },
     {
       "id": "sea-known-issue-2026-12-14-anniversary-token",

@@ -33,7 +33,7 @@ const ongoingIssue = initialFeed.notices.find(notice => notice.id === 'sea-known
 assert.equal(ongoingIssue.category, 'sea_maintenance');
 assert.equal(ongoingIssue.status, 'published');
 assert.equal(ongoingIssue.published_date, '2026-12-16');
-assert.equal(ongoingIssue.expires_at, null, '官方未公告修復日期，不得自動下架');
+assert.equal(ongoingIssue.expires_at, '2026-12-18T00:00:00+08:00', '12/17 臨時維修應在隔天台灣時間 00:00 隱藏');
 assert.equal(ongoingIssue.source_url, 'https://www.granadoespada.com/page/newsview.php?n=885');
 assert.equal(ongoingIssue.url, 'https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-known-issue-20261216/');
 assert.ok(ongoingIssue.content_text.includes('黨派及角色名稱'));
