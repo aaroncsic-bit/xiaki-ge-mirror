@@ -166,7 +166,7 @@ function extractCurrentNotices(rootDir, indexHtml) {
     const body = match[2];
     const id = attributes['data-notice-id'];
     const siteCategory = attributes['data-notice-category'];
-    const category = FEED_CATEGORY_OVERRIDES[siteCategory] || siteCategory;
+    const category = attributes['data-notice-feed-category'] || FEED_CATEGORY_OVERRIDES[siteCategory] || siteCategory;
     const categoryConfig = CATEGORY_CONFIG[category];
     if (!categoryConfig) throw new Error(`公告 ${id} 使用未知分類：${category}`);
 

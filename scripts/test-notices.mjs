@@ -15,9 +15,9 @@ const initialFeed = buildFeed({
 });
 
 assert.equal(initialFeed.notices.length, 32, '應轉換 32 篇目前公告');
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 19);
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 18);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 12);
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 1);
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 2);
 assert.ok(initialFeed.notices.every(notice => notice.category !== 'sea_known_issue'));
 const officialIssue = initialFeed.notices.find(notice => notice.id === 'sea-known-issue-2026-12-14-anniversary-token');
 assert.equal(officialIssue.category, 'sea_event');
@@ -30,13 +30,15 @@ assert.equal(officialIssue.source_url, 'https://www.granadoespada.com/page/newsv
 assert.ok(officialIssue.content_text.includes('1：1'));
 assert.equal(officialIssue.expires_at, '2026-12-17T00:00:00+08:00');
 const ongoingIssue = initialFeed.notices.find(notice => notice.id === 'sea-known-issue-2026-12-16-non-english-names');
-assert.equal(ongoingIssue.category, 'sea_event');
+assert.equal(ongoingIssue.category, 'sea_maintenance');
 assert.equal(ongoingIssue.status, 'published');
 assert.equal(ongoingIssue.published_date, '2026-12-16');
 assert.equal(ongoingIssue.expires_at, null, '官方未公告修復日期，不得自動下架');
 assert.equal(ongoingIssue.source_url, 'https://www.granadoespada.com/page/newsview.php?n=885');
 assert.equal(ongoingIssue.url, 'https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-known-issue-20261216/');
 assert.ok(ongoingIssue.content_text.includes('黨派及角色名稱'));
+assert.ok(ongoingIssue.content_text.includes('13:00～13:30'));
+assert.ok(ongoingIssue.content_text.includes('使用時間延長 10 小時'));
 assert.ok(!('maintenance_windows' in ongoingIssue));
 const battleUpdate = initialFeed.notices.find(notice => notice.id === 'kr-2026-12-11-battle-experience-update');
 assert.equal(battleUpdate.category, 'kr_update');
