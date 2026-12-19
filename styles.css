@@ -104,6 +104,8 @@ code { font-family: Consolas, "SFMono-Regular", monospace; }
 .hero { min-height: 820px; position: relative; display: grid; align-items: center; overflow: hidden; border-bottom: 1px solid #66543b; }
 .hero-backdrop, .hero-vignette { position: absolute; inset: 0; }
 .hero-backdrop { background: url("assets/hero-green.jpg") 70% center / cover no-repeat; transform: scale(1.025); }
+html[data-home-hero="1"] .hero-backdrop { background-image: url("assets/hero-red.jpg"); }
+html[data-home-hero="2"] .hero-backdrop { background-image: url("assets/hero-castle.jpg"); }
 .hero-vignette {
   background:
     linear-gradient(90deg, rgba(5,8,6,.98) 0%, rgba(5,8,6,.84) 31%, rgba(5,8,6,.18) 66%, rgba(5,8,6,.35) 100%),

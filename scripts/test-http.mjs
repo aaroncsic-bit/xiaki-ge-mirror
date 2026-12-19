@@ -6,6 +6,8 @@ import { fileURLToPath } from 'node:url';
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const expectedPaths = [
   '/',
+  '/assets/hero-red.jpg',
+  '/assets/hero-castle.jpg',
   '/melita/',
   '/melita/styles.css',
   '/melita/script.js',
