@@ -107,7 +107,7 @@ code { font-family: Consolas, "SFMono-Regular", monospace; }
 .hero-vignette {
   background:
     linear-gradient(90deg, rgba(5,8,6,.98) 0%, rgba(5,8,6,.84) 31%, rgba(5,8,6,.18) 66%, rgba(5,8,6,.35) 100%),
-    linear-gradient(180deg, rgba(4,5,4,.42), transparent 38%, rgba(4,5,4,.76));
+    linear-gradient(180deg, rgba(4,5,4,.42), transparent 38%, rgba(4,5,4,.76) 76%, #040504 96%);
 }
 .hero-content { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 64px; align-items: end; padding-block: 160px 120px; }
 .hero-copy { align-self: center; max-width: 670px; }
