@@ -60,7 +60,7 @@ const maintenanceId = 'sea-maintenance-2026-12-23';
 const initialMaintenance = initialFeed.notices.find(notice => notice.id === maintenanceId);
 assert.equal(initialMaintenance.source_url, 'https://www.granadoespada.com/page/newsview.php?n=886');
 assert.equal(initialMaintenance.important, false);
-assert.equal(initialMaintenance.expires_at, '2026-12-23T15:00:00+08:00');
+assert.equal(initialMaintenance.expires_at, '2026-12-23T16:00:00+08:00');
 assert.equal(initialMaintenance.published_date, '2026-12-23');
 assert.ok(initialMaintenance.content_text.includes('一次開啟 10 個林頓箱子'));
 assert.ok(initialMaintenance.content_text.includes('露西亞的冬季抽獎券'));
@@ -83,24 +83,24 @@ assert.deepEqual(initialMaintenance.maintenance_windows, [
     timezone_label: '台灣時間',
     date: '2026-12-23',
     start_time: '13:00',
-    end_time: '15:00',
-    display_text: '2026年12月23日 13:00～15:00'
+    end_time: '16:00',
+    display_text: '2026年12月23日 13:00～16:00'
   },
   {
     timezone_code: 'EST',
     timezone_label: '美國東部時間',
     date: '2026-12-23',
     start_time: '00:00',
-    end_time: '02:00',
-    display_text: '2026年12月23日 00:00～02:00'
+    end_time: '03:00',
+    display_text: '2026年12月23日 00:00～03:00'
   },
   {
     timezone_code: 'CET',
     timezone_label: '歐洲中部時間',
     date: '2026-12-23',
     start_time: '06:00',
-    end_time: '08:00',
-    display_text: '2026年12月23日 06:00～08:00'
+    end_time: '09:00',
+    display_text: '2026年12月23日 06:00～09:00'
   }
 ]);
 assert.ok(initialFeed.notices.filter(notice => notice.category !== 'sea_maintenance').every(notice => !('maintenance_windows' in notice)));
@@ -162,8 +162,8 @@ assert.equal(lfFeed.feed_revision, 1, '換行格式不同不得增加 feed_revis
 assert.ok(lfFeed.notices.every(notice => notice.revision === 1), '換行格式不同不得增加公告修訂版號');
 
 const changedMaintenanceHtml = originalHtml.replace(
-  '2026年12月23日 13:00～15:00',
-  '2026年12月23日 13:05～15:00'
+  '2026年12月23日 13:00～16:00',
+  '2026年12月23日 13:05～16:00'
 );
 const changedMaintenanceFeed = buildFeed({
   rootDir,
@@ -177,7 +177,7 @@ assert.equal(changedMaintenance.maintenance_windows[0].start_time, '13:05');
 assert.ok(changedMaintenanceFeed.notices.filter(notice => notice.id !== maintenanceId).every(notice => notice.revision === 1));
 
 const missingTimezoneHtml = originalHtml.replace(
-  /\s*<p><strong>CET／歐洲中部時間<\/strong><time[^>]*>2026年12月23日 06:00～08:00<\/time><\/p>/,
+  /\s*<p><strong>CET／歐洲中部時間<\/strong><time[^>]*>2026年12月23日 06:00～09:00<\/time><\/p>/,
   ''
 );
 assert.throws(

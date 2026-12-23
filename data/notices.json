@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "feed_revision": 54,
-  "generated_at": "2026-12-23T02:12:34.654Z",
+  "feed_revision": 55,
+  "generated_at": "2026-12-23T07:27:28.130Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
@@ -700,24 +700,24 @@
     },
     {
       "id": "sea-maintenance-2026-12-23",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "category": "sea_maintenance",
       "category_label": "SEA 維修",
       "server_scope": "SEA",
       "sea_release_status": "confirmed",
-      "title": "2026年12月23日 SEA 例行維修公告",
-      "summary": "新增林頓箱子一次開啟 10 個的功能，公布各伺服器露西亞冬季抽獎券持有量前三名並移除持有的抽獎券。",
-      "content_text": "SGT／台灣時間 2026年12月23日 13:00～15:00\n\nEST／美國東部時間 2026年12月23日 00:00～02:00\n\nCET／歐洲中部時間 2026年12月23日 06:00～08:00\n\nSCHEDULED MAINTENANCE · 2026.12.23\n例行維修內容\n\n系統更新\n林頓箱子新增一次開啟 10 個\n將新增一次開啟 10 個林頓箱子的功能。\n\n活動\n露西亞的冬季抽獎券\n恭喜各伺服器持有「露西亞的冬季抽獎券」數量最多的前三名家族。玩家持有的「露西亞的冬季抽獎券」道具將被刪除。\n夏希漢化繁中活動頁 · SEA 官方活動原文\n\n系統維護\n例行伺服器維護\n官方將對內部伺服器與系統進行例行維護。\n\n查看 SEA 官方維修公告",
+      "title": "2026年12月23日 SEA 例行維修公告（延長）",
+      "summary": "維修延長至台灣時間 16:00；新增林頓箱子一次開啟 10 個的功能，公布各伺服器露西亞冬季抽獎券持有量前三名並移除持有的抽獎券。",
+      "content_text": "SGT／台灣時間 2026年12月23日 13:00～16:00\n\nEST／美國東部時間 2026年12月23日 00:00～03:00\n\nCET／歐洲中部時間 2026年12月23日 06:00～09:00\n\nSCHEDULED MAINTENANCE · 2026.12.23\n例行維修內容\n\n系統更新\n林頓箱子新增一次開啟 10 個\n將新增一次開啟 10 個林頓箱子的功能。\n\n活動\n露西亞的冬季抽獎券\n恭喜各伺服器持有「露西亞的冬季抽獎券」數量最多的前三名家族。玩家持有的「露西亞的冬季抽獎券」道具將被刪除。\n夏希漢化繁中活動頁 · SEA 官方活動原文\n\n系統維護\n例行伺服器維護\n官方將對內部伺服器與系統進行例行維護。\n\n查看 SEA 官方維修公告",
       "published_at": null,
       "published_date": "2026-12-23",
       "published_precision": "date",
-      "updated_at": "2026-12-23T02:12:34.654Z",
+      "updated_at": "2026-12-23T07:27:28.130Z",
       "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/#maintenance",
       "source_url": "https://www.granadoespada.com/page/newsview.php?n=886",
       "image_url": null,
       "important": false,
-      "expires_at": "2026-12-23T15:00:00+08:00",
+      "expires_at": "2026-12-23T16:00:00+08:00",
       "withdrawn_at": null,
       "maintenance_windows": [
         {
@@ -725,27 +725,27 @@
           "timezone_label": "台灣時間",
           "date": "2026-12-23",
           "start_time": "13:00",
-          "end_time": "15:00",
-          "display_text": "2026年12月23日 13:00～15:00"
+          "end_time": "16:00",
+          "display_text": "2026年12月23日 13:00～16:00"
         },
         {
           "timezone_code": "EST",
           "timezone_label": "美國東部時間",
           "date": "2026-12-23",
           "start_time": "00:00",
-          "end_time": "02:00",
-          "display_text": "2026年12月23日 00:00～02:00"
+          "end_time": "03:00",
+          "display_text": "2026年12月23日 00:00～03:00"
         },
         {
           "timezone_code": "CET",
           "timezone_label": "歐洲中部時間",
           "date": "2026-12-23",
           "start_time": "06:00",
-          "end_time": "08:00",
-          "display_text": "2026年12月23日 06:00～08:00"
+          "end_time": "09:00",
+          "display_text": "2026年12月23日 06:00～09:00"
         }
       ],
-      "content_hash": "sha256:fb33fa67cc4b47347daf158706f53037c55327a5d21c66d8cdaeef126a786fb0"
+      "content_hash": "sha256:a2e7c9121395a7ee4e58f79027e511542021983be476e85426f9ec3e259a6f8c"
     },
     {
       "id": "sea-known-issue-2026-12-16-non-english-names",
