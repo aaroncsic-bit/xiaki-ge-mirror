@@ -333,6 +333,13 @@ html[data-home-hero="2"] .hero-backdrop { background-image: url("assets/hero-cas
 .maintenance-character-preview .image-button { overflow: hidden; background: radial-gradient(circle at 50% 34%, rgba(117,91,64,.5), rgba(10,9,8,.96) 62%); }
 .maintenance-character-preview .image-button { min-height: 360px; display: grid; place-items: center; }
 .maintenance-character-preview .image-button img { width: auto; max-width: 100%; max-height: 360px; margin: 0 auto; object-position: center top; }
+@media (max-width: 680px) {
+  .maintenance-change :is(.maintenance-rewards, .maintenance-ranking) table { min-width: 0; }
+  .maintenance-change :is(.maintenance-rewards, .maintenance-ranking) :is(th, td) { padding: 8px 5px; }
+  .maintenance-change .maintenance-rewards :is(th, td):not(:nth-child(2)) { white-space: nowrap; text-align: center; width: 1%; }
+  .maintenance-change .maintenance-ranking table { table-layout: fixed; }
+  .maintenance-change .maintenance-ranking td { overflow-wrap: anywhere; }
+}
 .maintenance-table-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .maintenance-table-stack { display: grid; align-content: start; gap: 18px; }
 .maintenance-table-wrap { width: 100%; overflow-x: auto; }
