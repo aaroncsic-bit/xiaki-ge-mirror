@@ -14,8 +14,8 @@ const initialFeed = buildFeed({
   now: '2026-10-28T10:00:00.000Z'
 });
 
-assert.equal(initialFeed.notices.length, 35, '應轉換 35 篇目前公告');
-assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 20);
+assert.equal(initialFeed.notices.length, 36, '應轉換 36 篇目前公告');
+assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_event').length, 21);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'kr_update').length, 13);
 assert.equal(initialFeed.notices.filter(notice => notice.category === 'sea_maintenance').length, 2);
 const melita = initialFeed.notices.find(notice => notice.id === 'kr-2026-12-17-melita');
@@ -56,6 +56,16 @@ assert.ok(originalHtml.includes('<a href="#official-issues">官方已知問題</
 assert.ok(initialFeed.notices.every(notice => notice.revision === 1));
 assert.ok(initialFeed.notices.every(notice => notice.published_at === null));
 assert.ok(initialFeed.notices.filter(notice => notice.server_scope === 'KR').every(notice => notice.sea_release_status === 'unconfirmed'));
+const pingGuide = initialFeed.notices.find(notice => notice.id === 'sea-event-2026-12-31-ping-test');
+assert.ok(pingGuide, '應收錄 SEA 890 延遲測試指南');
+assert.equal(pingGuide.source_url, 'https://www.granadoespada.com/page/newsview.php?n=890');
+assert.equal(pingGuide.category, 'sea_event');
+assert.equal(pingGuide.published_date, '2026-12-31');
+assert.equal(pingGuide.expires_at, null);
+assert.ok(pingGuide.url.endsWith('/sea-ping-test-guide/'));
+for (const phrase of ['Ferruccio', 'Jilberto', 'Espada', '10 毫秒或 10%', '重新測試', '複製結果']) {
+  assert.ok(pingGuide.content_text.includes(phrase), '公告缺少：' + phrase);
+}
 assert.ok(initialFeed.notices.some(notice => notice.source_url === 'https://www.granadoespada.com/page/newsview.php?n=888' && notice.category === 'sea_event' && notice.content_text.includes('活動用伊奈克斯空靈武器召喚石')));
 assert.ok(initialFeed.notices.some(notice => notice.source_url === 'https://www.granadoespada.com/page/newsview.php?n=887' && notice.category === 'sea_event' && notice.content_text.includes('活動用玫瑰之刺')));
 const maintenanceId = 'sea-maintenance-2026-12-30';
@@ -217,7 +227,7 @@ const withdrawnFeed = buildFeed({
   now: '2026-10-14T13:00:00.000Z'
 });
 const withdrawnNotice = withdrawnFeed.notices.find(notice => notice.id === escapedId);
-assert.equal(withdrawnFeed.notices.length, 35, '撤回公告應保留墓碑紀錄');
+assert.equal(withdrawnFeed.notices.length, 36, '撤回公告應保留墓碑紀錄');
 assert.equal(withdrawnNotice.revision, 3, '撤回時應再次增加修訂版號');
 assert.equal(withdrawnNotice.status, 'withdrawn');
 assert.equal(withdrawnNotice.withdrawn_at, '2026-10-14T13:00:00.000Z');
@@ -246,4 +256,4 @@ assert.equal(generalNotice.published_precision, 'datetime');
 assert.equal(generalNotice.published_at, '2026-10-14T21:00:00+08:00');
 validateFeed(allCategoryFeed);
 
-console.log('公告接口測試成功：35 篇轉換、已知問題映射、例行維修時間、舊資料遷移、未變更、修改、撤回、五種管理器分類與日期精度規則均通過。');
+console.log('公告接口測試成功：36 篇轉換、已知問題映射、例行維修時間、舊資料遷移、未變更、修改、撤回、五種管理器分類與日期精度規則均通過。');

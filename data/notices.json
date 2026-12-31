@@ -1,13 +1,36 @@
 {
   "schema_version": 1,
-  "feed_revision": 56,
-  "generated_at": "2026-12-30T05:53:56.366Z",
+  "feed_revision": 57,
+  "generated_at": "2026-12-31T23:03:15.235Z",
   "source": {
     "name": "夏希漢化 GitHub 鏡像站",
     "site_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/",
     "feed_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/data/notices.json"
   },
   "notices": [
+    {
+      "id": "sea-event-2026-12-31-ping-test",
+      "revision": 1,
+      "status": "published",
+      "category": "sea_event",
+      "category_label": "SEA 活動",
+      "server_scope": "SEA",
+      "sea_release_status": "confirmed",
+      "title": "伺服器延遲測試指南",
+      "summary": "登入前用瀏覽器比較新加坡、歐洲與北美的連線延遲，找出適合你的伺服器區域。",
+      "content_text": "Find Your Fastest Region - Ping Test\n\n找出最快的伺服器區域\n\n各位開拓者，大家好！登入遊戲前，只要開啟官方測速頁，就能比較新加坡、歐洲和北美三區的連線延遲。\n\n開啟官方繁中測速頁 ↗\n\n區域與伺服器\n\n區域 伺服器\n\n新加坡 Ferruccio\n\n歐洲 Jilberto\n\n北美 Espada\n\n如何測試\n\n- 用電腦或手機瀏覽器開啟測速頁，測試會自動開始，無須安裝軟體。\n\n- 測試結束後， 延遲最低的區域會排在中央 ，左邊是第二名，右邊是第三名。\n\n- 想再測一次，點選「重新測試」即可。\n\n怎麼看測試結果？\n\n每張卡片上的數字是連線延遲，單位為毫秒（ms）。數值越低，連線越快。若兩個區域的延遲差距在 10 毫秒或 10% 以內 ，實際遊玩時通常很難感覺到差別，測速頁會將兩區並列第一。\n\n測試時請注意\n\n瀏覽器測得的延遲可能和遊戲內顯示的數值不同。建議用這些數字比較各區的連線速度。\n\nWi-Fi 或 VPN 都可能大幅影響測試結果。建議使用平常玩遊戲時的網路連線測試，方便比較。\n\n如何回報連線問題？\n\n請在測速頁點選「 複製結果 」，將複製的文字貼到問題回報中。這段文字會列出你連到三個區域的延遲，方便官方調查。\n\n測速頁提供英文、德文、日文、簡體中文、繁體中文及韓文，可從右上角的選單切換語言。\n\n謝謝各位開拓者的協助！\nimcGAMES\n\n夏希漢化｜非官方繁體中文整理\n\n查看 SEA 官方原文公告",
+      "published_at": null,
+      "published_date": "2026-12-31",
+      "published_precision": "date",
+      "updated_at": "2026-12-31T23:03:15.235Z",
+      "url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/sea-ping-test-guide/",
+      "source_url": "https://www.granadoespada.com/page/newsview.php?n=890",
+      "image_url": "https://aaroncsic-bit.github.io/xiaki-ge-mirror/assets/hero-castle.jpg",
+      "important": false,
+      "expires_at": null,
+      "withdrawn_at": null,
+      "content_hash": "sha256:438c3771fb7cfb7b7d3af5c9dae2762719ea527c0bf6dd902c767e961fb1abed"
+    },
     {
       "id": "sea-event-2026-12-30-one-bowl-to-grow-on",
       "revision": 1,

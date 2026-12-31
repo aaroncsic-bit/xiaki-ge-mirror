@@ -63,6 +63,8 @@ const expectedPaths = [
   '/autumn-double-treat-event/assets/autumn-mid.jpg',
   '/i-wanna-be-a-grown-up-event/',
   '/i-wanna-be-a-grown-up-event/assets/hero.jpg',
+  '/sea-ping-test-guide/',
+  '/sea-ping-test-guide/styles.css',
   '/one-bowl-to-grow-on-event/',
   '/one-bowl-to-grow-on-event/assets/hero.jpg',
   '/december-2026-limit-break-event/',
@@ -133,14 +135,14 @@ try {
     throw new Error('notices.json 的 Content-Type 不是 application/json。');
   }
   const feed = await feedResponse.json();
-  if (feed.schema_version !== 1 || feed.notices.length !== 48) {
+  if (feed.schema_version !== 1 || feed.notices.length !== 49) {
     throw new Error('HTTP 取得的公告 JSON 結構或數量錯誤。');
   }
 
   const schema = await (await fetch(`${baseUrl}/data/notices.schema.json`)).json();
   if (schema.title !== '夏希漢化公告 Feed') throw new Error('公告 schema 無法正確讀取。');
 
-  console.log('本機 HTTP 測試成功：首頁、SEA 公告頁、韓版子頁、繁中配圖、BLACKOUT素材、48 篇公告 JSON 與 schema 均可正常讀取。');
+  console.log('本機 HTTP 測試成功：首頁、SEA 公告頁、韓版子頁、繁中配圖、BLACKOUT素材、49 篇公告 JSON 與 schema 均可正常讀取。');
 } finally {
   await new Promise(resolve => server.close(resolve));
 }

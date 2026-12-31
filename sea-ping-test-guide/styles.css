@@ -1,0 +1,29 @@
+.ping-guide .article-heading {
+  background: linear-gradient(90deg, rgba(11,10,9,.97), rgba(15,12,9,.81) 52%, rgba(12,9,6,.35)),
+              url("../assets/hero-castle.jpg") center 40% / cover;
+}
+.ping-guide .article-heading h1 { font-size: clamp(2rem, 4.25vw, 3.35rem); line-height: 1.28; text-wrap: balance; }
+.ping-guide .article-heading h1 + p { max-width: 36em; margin: 18px 0 24px; color: #f0e5d3; font-size: 1.1rem; line-height: 1.9; }
+.ping-link { display: inline-flex; gap: 20px; align-items: center; padding: 12px 20px; background: #edc287; color: #21160b; font-weight: 700; text-decoration: none; border: 1px solid #ffdaa1; }
+.ping-link:hover { background: #ffdaa1; }
+.ping-link:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+.ping-start { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(32px, 5vw, 64px); }
+.ping-start h2 { margin: 0 0 20px; font-size: 1.8rem; }
+.ping-start table { min-width: 0; border: 1px solid var(--line); font-size: 1rem; }
+.ping-start th, .ping-start td { padding: 10px 8px; text-align: left; }
+.ping-start th[scope="row"] { color: var(--ink); background: transparent; font-weight: 500; }
+.ping-start td { font-family: Georgia, serif; font-size: 1.13rem; }
+.ping-start ol { margin: 0; padding-left: 1.55em; color: #d4c9b9; line-height: 1.85; }
+.ping-start li { padding-left: .35em; }
+.ping-start li + li { margin-top: 12px; }
+.ping-start li::marker, .ping-start strong { color: #f2c68d; font-weight: 700; }
+.ping-guide .content-section h2 { font-size: clamp(1.7rem, 3.4vw, 2.55rem); }
+.ping-guide .prose h3 { margin-top: 1.5em; color: var(--ink); }
+.ping-guide .prose p:last-child { margin-bottom: 0; }
+@media (max-width: 760px) {
+  .ping-start { grid-template-columns: 1fr; }
+  .ping-guide .eyebrow { text-wrap: balance; }
+  .ping-guide .article-heading { background-position: 58% center; background-image: linear-gradient(rgba(10,8,6,.78),rgba(10,8,6,.91)),url("../assets/hero-castle.jpg"); }
+  .ping-guide .article-heading h1 { font-size: clamp(1.45rem, 7.5vw, 1.9rem); }
+  .ping-guide .article-heading h1 + p { font-size: 1rem; }
+}
